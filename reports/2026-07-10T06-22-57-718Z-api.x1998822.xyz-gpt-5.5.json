@@ -1,0 +1,160 @@
+{
+  "testedAt": "2026-07-10T06:22:57.717Z",
+  "endpoint": "https://api.x1998822.xyz/chat/completions",
+  "model": "gpt-5.5",
+  "results": [
+    {
+      "id": "exact",
+      "name": "Exact output",
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 543,
+      "requestId": "d55f4ed8-9695-4227-b686-86a00cf16555",
+      "expected": "RELAY_TEST_6be6e546",
+      "output": "",
+      "responseModel": "",
+      "usage": null,
+      "usageMissing": true,
+      "error": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>鑫旺NeKoAPI - AI API Gateway</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-D1ULQ7l0.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-vue-CkHOcbHv.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-i18n-GqxpthPm.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-misc-BmVSJmPY.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/vendor-misc-DB0Q8XAf.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-zzwhbiTb.css\">\n  <script nonce=\"mnlxfNpdd9AjKKl9xy/9NA==\">window.__APP_CONFIG__={\"registration_enabled\":true,\"email_verify_enabled\":true,\"registration_email_suffix_whitelist\":[\"@qq.com\",\"@gmail.com\",\"*.edu.cn\"],\"promo_code_enabled\":true,\"password_reset_enabled\":true,\"invitation_co"
+    },
+    {
+      "id": "repeat",
+      "name": "temperature=0 repeatability",
+      "ok": true,
+      "samples": [
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 501,
+          "output": "",
+          "usage": null,
+          "error": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>鑫旺NeKoAPI - AI API Gateway</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-D1ULQ7l0.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-vue-CkHOcbHv.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-i18n-GqxpthPm.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-misc-BmVSJmPY.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/vendor-misc-DB0Q8XAf.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-zzwhbiTb.css\">\n  <script nonce=\"4NJ900bgLsJEEJJtAyHDlQ==\">window.__APP_CONFIG__={\"registration_enabled\":true,\"email_verify_enabled\":true,\"registration_email_suffix_whitelist\":[\"@qq.com\",\"@gmail.com\",\"*.edu.cn\"],\"promo_code_enabled\":true,\"password_reset_enabled\":true,\"invitation_co"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 181,
+          "output": "",
+          "usage": null,
+          "error": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>鑫旺NeKoAPI - AI API Gateway</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-D1ULQ7l0.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-vue-CkHOcbHv.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-i18n-GqxpthPm.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-misc-BmVSJmPY.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/vendor-misc-DB0Q8XAf.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-zzwhbiTb.css\">\n  <script nonce=\"wTW2kQac21y+RLymaQHsmA==\">window.__APP_CONFIG__={\"registration_enabled\":true,\"email_verify_enabled\":true,\"registration_email_suffix_whitelist\":[\"@qq.com\",\"@gmail.com\",\"*.edu.cn\"],\"promo_code_enabled\":true,\"password_reset_enabled\":true,\"invitation_co"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 166,
+          "output": "",
+          "usage": null,
+          "error": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>鑫旺NeKoAPI - AI API Gateway</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-D1ULQ7l0.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-vue-CkHOcbHv.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-i18n-GqxpthPm.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-misc-BmVSJmPY.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/vendor-misc-DB0Q8XAf.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-zzwhbiTb.css\">\n  <script nonce=\"LRJcv0pTzCT0Xuj+l1bj1g==\">window.__APP_CONFIG__={\"registration_enabled\":true,\"email_verify_enabled\":true,\"registration_email_suffix_whitelist\":[\"@qq.com\",\"@gmail.com\",\"*.edu.cn\"],\"promo_code_enabled\":true,\"password_reset_enabled\":true,\"invitation_co"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 181,
+          "output": "",
+          "usage": null,
+          "error": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>鑫旺NeKoAPI - AI API Gateway</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-D1ULQ7l0.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-vue-CkHOcbHv.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-i18n-GqxpthPm.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-misc-BmVSJmPY.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/vendor-misc-DB0Q8XAf.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-zzwhbiTb.css\">\n  <script nonce=\"JQhk/BNeYOj82cbrKTMmaA==\">window.__APP_CONFIG__={\"registration_enabled\":true,\"email_verify_enabled\":true,\"registration_email_suffix_whitelist\":[\"@qq.com\",\"@gmail.com\",\"*.edu.cn\"],\"promo_code_enabled\":true,\"password_reset_enabled\":true,\"invitation_co"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 166,
+          "output": "",
+          "usage": null,
+          "error": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>鑫旺NeKoAPI - AI API Gateway</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-D1ULQ7l0.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-vue-CkHOcbHv.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-i18n-GqxpthPm.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-misc-BmVSJmPY.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/vendor-misc-DB0Q8XAf.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-zzwhbiTb.css\">\n  <script nonce=\"zee+vpCjVX4I5EDbEMgJNw==\">window.__APP_CONFIG__={\"registration_enabled\":true,\"email_verify_enabled\":true,\"registration_email_suffix_whitelist\":[\"@qq.com\",\"@gmail.com\",\"*.edu.cn\"],\"promo_code_enabled\":true,\"password_reset_enabled\":true,\"invitation_co"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 180,
+          "output": "",
+          "usage": null,
+          "error": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>鑫旺NeKoAPI - AI API Gateway</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-D1ULQ7l0.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-vue-CkHOcbHv.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-i18n-GqxpthPm.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-misc-BmVSJmPY.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/vendor-misc-DB0Q8XAf.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-zzwhbiTb.css\">\n  <script nonce=\"8jlw1cApMME1+vpiYIX8ag==\">window.__APP_CONFIG__={\"registration_enabled\":true,\"email_verify_enabled\":true,\"registration_email_suffix_whitelist\":[\"@qq.com\",\"@gmail.com\",\"*.edu.cn\"],\"promo_code_enabled\":true,\"password_reset_enabled\":true,\"invitation_co"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 166,
+          "output": "",
+          "usage": null,
+          "error": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>鑫旺NeKoAPI - AI API Gateway</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-D1ULQ7l0.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-vue-CkHOcbHv.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-i18n-GqxpthPm.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-misc-BmVSJmPY.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/vendor-misc-DB0Q8XAf.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-zzwhbiTb.css\">\n  <script nonce=\"Uvk5IHQLupovjO6+wztLKw==\">window.__APP_CONFIG__={\"registration_enabled\":true,\"email_verify_enabled\":true,\"registration_email_suffix_whitelist\":[\"@qq.com\",\"@gmail.com\",\"*.edu.cn\"],\"promo_code_enabled\":true,\"password_reset_enabled\":true,\"invitation_co"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 181,
+          "output": "",
+          "usage": null,
+          "error": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>鑫旺NeKoAPI - AI API Gateway</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-D1ULQ7l0.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-vue-CkHOcbHv.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-i18n-GqxpthPm.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-misc-BmVSJmPY.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/vendor-misc-DB0Q8XAf.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-zzwhbiTb.css\">\n  <script nonce=\"dAIpJSANcXOwEmwC2NT3Xw==\">window.__APP_CONFIG__={\"registration_enabled\":true,\"email_verify_enabled\":true,\"registration_email_suffix_whitelist\":[\"@qq.com\",\"@gmail.com\",\"*.edu.cn\"],\"promo_code_enabled\":true,\"password_reset_enabled\":true,\"invitation_co"
+        }
+      ],
+      "elapsedMs": 215,
+      "minSimilarity": 1,
+      "outputs": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "max_tokens",
+      "name": "max_tokens pass-through",
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 166,
+      "output": "",
+      "completionTokens": null,
+      "usage": null,
+      "error": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>鑫旺NeKoAPI - AI API Gateway</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-D1ULQ7l0.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-vue-CkHOcbHv.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-i18n-GqxpthPm.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-misc-BmVSJmPY.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/vendor-misc-DB0Q8XAf.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-zzwhbiTb.css\">\n  <script nonce=\"bazQyeckHRfZc5EOG0gghA==\">window.__APP_CONFIG__={\"registration_enabled\":true,\"email_verify_enabled\":true,\"registration_email_suffix_whitelist\":[\"@qq.com\",\"@gmail.com\",\"*.edu.cn\"],\"promo_code_enabled\":true,\"password_reset_enabled\":true,\"invitation_co"
+    },
+    {
+      "id": "max_completion_tokens",
+      "name": "max_completion_tokens pass-through",
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 181,
+      "output": "",
+      "completionTokens": null,
+      "usage": null,
+      "error": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>鑫旺NeKoAPI - AI API Gateway</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-D1ULQ7l0.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-vue-CkHOcbHv.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-i18n-GqxpthPm.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-misc-BmVSJmPY.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/vendor-misc-DB0Q8XAf.css\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-zzwhbiTb.css\">\n  <script nonce=\"HeTzqf5yFMsqCm176cGD7g==\">window.__APP_CONFIG__={\"registration_enabled\":true,\"email_verify_enabled\":true,\"registration_email_suffix_whitelist\":[\"@qq.com\",\"@gmail.com\",\"*.edu.cn\"],\"promo_code_enabled\":true,\"password_reset_enabled\":true,\"invitation_co"
+    },
+    {
+      "id": "stream",
+      "name": "Streaming first token",
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 329,
+      "firstByteMs": 167,
+      "firstTokenMs": null,
+      "chunks": 6,
+      "output": "",
+      "error": null
+    }
+  ],
+  "assessment": {
+    "verdict": "suspicious",
+    "flags": [
+      {
+        "level": "medium",
+        "text": "Exact-output probe did not match exactly."
+      },
+      {
+        "level": "low",
+        "text": "Successful response omitted usage data."
+      },
+      {
+        "level": "medium",
+        "text": "Streaming succeeded but no token was parsed."
+      }
+    ],
+    "avgLatencyMs": 245,
+    "successRate": "5/5"
+  },
+  "id": "2026-07-10T06-22-57-718Z-api.x1998822.xyz-gpt-5.5",
+  "fileName": "2026-07-10T06-22-57-718Z-api.x1998822.xyz-gpt-5.5.json",
+  "savedAt": "2026-07-10T06:22:57.718Z"
+}

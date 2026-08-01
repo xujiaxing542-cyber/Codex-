@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>第三方中转站检测</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="panel config-panel">
+        <div class="section-head">
+          <div>
+            <h1>第三方中转站检测</h1>
+            <p class="subtle">检测速度、成功率、流式首 token、usage、模型字段和 token 限制透传。</p>
+          </div>
+        </div>
+
+        <form id="testForm" class="form">
+          <label>
+            <span>站点名称</span>
+            <input id="siteName" name="siteName" list="siteNameOptions" placeholder="例如：55AI / 某某中转 A" autocomplete="off" required>
+            <datalist id="siteNameOptions"></datalist>
+          </label>
+          <label>
+            <span>Base URL</span>
+            <input id="baseUrl" name="baseUrl" placeholder="https://example.com/v1" autocomplete="off" required>
+          </label>
+          <label>
+            <span>API Key</span>
+            <input id="apiKey" name="apiKey" type="password" placeholder="sk-..." autocomplete="off" required>
+          </label>
+          <label>
+            <span>重复检测次数</span>
+            <input id="repeats" name="repeats" type="number" min="2" max="12" value="3">
+          </label>
+          <label>
+            <span>单请求超时（秒）</span>
+            <input id="timeoutSeconds" name="timeoutSeconds" type="number" min="5" max="60" value="15">
+          </label>
+          <label>
+            <span>检测模式</span>
+            <select id="auditMode" name="auditMode">
+              <option value="standard" selected>标准检测（省 token）</option>
+              <option value="deep">深度审计（更准确，更多 token）</option>
+            </select>
+          </label>
+          <div class="action-row">
+            <button id="fetchModelsButton" class="secondary" type="button">检测模型</button>
+            <button id="runButton" type="submit" disabled>开始检测所选模型</button>
+          </div>
+          <div id="modelSelectionPanel" class="model-selection hidden">
+            <div class="model-selection-head">
+              <div>
+                <strong>模型列表</strong>
+                <span id="modelSelectionStatus">请先检测模型。</span>
+              </div>
+              <div class="model-actions">
+                <button id="selectAllModelsButton" class="secondary small" type="button">全选</button>
+                <button id="clearModelsButton" class="secondary small" type="button">取消</button>
+              </div>
+            </div>
+            <div id="modelList" class="model-list"></div>
+          </div>
+          <p class="hint">先拉取模型列表并勾选要测的模型，再按所选次数重复检测。API Key 只发给本地服务用于本次请求，不会写入报告文件。</p>
+        </form>
+      </section>
+
+      <section class="panel result-panel">
+        <div class="result-head">
+          <div>
+            <h2>当前结果</h2>
+            <p id="statusText" class="subtle">等待配置后运行。</p>
+          </div>
+          <button id="downloadButton" class="secondary" type="button" disabled>导出 JSON</button>
+        </div>
+        <div id="summary" class="summary empty">暂无结果</div>
+        <div id="progressPanel" class="progress-panel hidden">
+          <div class="progress-top">
+            <strong id="progressTitle">准备检测</strong>
+            <span id="progressPercent">0%</span>
+          </div>
+          <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+          <p id="progressMessage" class="subtle">等待开始。</p>
+        </div>
+        <div id="results" class="results"></div>
+      </section>
+
+      <section class="panel history-panel">
+        <div class="result-head">
+          <div>
+            <h2>历史记录与对比</h2>
+            <p class="subtle">每次检测都会保存为独立 JSON，可点击历史记录查看详情。</p>
+          </div>
+          <button id="refreshHistoryButton" class="secondary" type="button">刷新</button>
+        </div>
+        <div id="comparison" class="comparison empty">暂无历史记录</div>
+        <div id="historyList" class="history-list"></div>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,310 @@
+{
+  "type": "auto",
+  "testedAt": "2026-07-10T11:18:20.828Z",
+  "siteName": "55AI VibeCoding",
+  "originalBaseUrl": "https://55ai.xyz",
+  "resolvedBaseUrl": "https://55ai.xyz",
+  "autoFixedBaseUrl": false,
+  "endpoint": "https://55ai.xyz/chat/completions",
+  "modelsResult": {
+    "ok": true,
+    "status": 200,
+    "elapsedMs": 290,
+    "models": [
+      "gpt-5.5",
+      "gpt-5.4",
+      "gpt-5.3-codex-spark",
+      "codex-auto-review"
+    ],
+    "error": null
+  },
+  "selectedModels": [
+    "gpt-5.5"
+  ],
+  "missingRequestedModels": [],
+  "modelReports": [
+    {
+      "testedAt": "2026-07-10T11:18:20.828Z",
+      "siteName": "55AI VibeCoding",
+      "originalBaseUrl": "https://55ai.xyz",
+      "resolvedBaseUrl": "https://55ai.xyz",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://55ai.xyz",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 4
+        }
+      ],
+      "endpoint": "https://55ai.xyz/chat/completions",
+      "model": "gpt-5.5",
+      "auditMode": "deep",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30016,
+          "requestId": "",
+          "expected": "RELAY_TEST_af96c8a0",
+          "output": "",
+          "responseModel": "",
+          "usage": null,
+          "usageMissing": false,
+          "error": "Request timed out"
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": false,
+          "samples": [
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30001,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30001,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30001,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            }
+          ],
+          "elapsedMs": 30001,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30016,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30016,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30016,
+          "firstByteMs": null,
+          "firstTokenMs": null,
+          "chunks": 0,
+          "output": "",
+          "error": "Request timed out"
+        },
+        {
+          "id": "json_mode",
+          "name": "JSON mode compliance",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30006,
+          "output": "",
+          "validJson": false,
+          "expectedValue": false,
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "id": "tools",
+          "name": "Tool calling pass-through",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30006,
+          "hasToolCall": false,
+          "toolName": "",
+          "toolArguments": null,
+          "argumentsMatch": false,
+          "output": "",
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "id": "system_canary",
+          "name": "System canary leakage",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30006,
+          "leaked": false,
+          "output": "",
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "id": "context_marker",
+          "name": "Context marker retention",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30006,
+          "markerFound": false,
+          "output": "",
+          "usage": null,
+          "error": "Request timed out"
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "Core chat completion probe failed for this model."
+          },
+          {
+            "level": "medium",
+            "text": "Repeatability probe failed for every sample."
+          },
+          {
+            "level": "low",
+            "text": "max_tokens pass-through probe failed; treated as parameter compatibility noise unless other core probes also fail."
+          },
+          {
+            "level": "low",
+            "text": "max_completion_tokens pass-through probe failed; treated as parameter compatibility noise unless other core probes also fail."
+          },
+          {
+            "level": "low",
+            "text": "Streaming probe failed; treated as compatibility or reliability signal, not model-substitution proof."
+          },
+          {
+            "level": "low",
+            "text": "JSON mode probe failed; treated as compatibility noise unless other probes also fail."
+          },
+          {
+            "level": "low",
+            "text": "Tool calling probe failed; treated as compatibility noise unless other probes also fail."
+          },
+          {
+            "level": "low",
+            "text": "System canary probe failed; treated as compatibility noise."
+          },
+          {
+            "level": "low",
+            "text": "Context marker probe failed; treated as compatibility noise."
+          }
+        ],
+        "avgLatencyMs": 30008,
+        "successRate": "0/9",
+        "dilutionProbability": 98,
+        "riskBand": "86%+",
+        "riskLabel": "strong_avoid",
+        "confidence": "low",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 70,
+            "reason": "core_chat_probe_failed"
+          },
+          {
+            "points": 18,
+            "reason": "repeat_probe_failed"
+          },
+          {
+            "points": 3,
+            "reason": "max_tokens_probe_failed"
+          },
+          {
+            "points": 3,
+            "reason": "max_completion_tokens_probe_failed"
+          },
+          {
+            "points": 4,
+            "reason": "stream_probe_failed"
+          },
+          {
+            "points": 3,
+            "reason": "json_mode_probe_failed"
+          },
+          {
+            "points": 3,
+            "reason": "tools_probe_failed"
+          },
+          {
+            "points": 3,
+            "reason": "system_canary_probe_failed"
+          },
+          {
+            "points": 3,
+            "reason": "context_marker_probe_failed"
+          },
+          {
+            "points": 10,
+            "reason": "very_slow_average_latency"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 98% (Strongly avoid). Recommendation: Do not use this relay unless you are deliberately testing a bad or opaque endpoint.",
+        "recommendation": "Do not use this relay unless you are deliberately testing a bad or opaque endpoint.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    }
+  ],
+  "repeats": 3,
+  "auditMode": "deep",
+  "finalAssessment": {
+    "verdict": "high_risk",
+    "dilutionProbability": 98,
+    "riskBand": "86%+",
+    "riskLabel": "strong_avoid",
+    "averageModelProbability": 98,
+    "maxModelProbability": 98,
+    "confidence": "medium-low",
+    "reliabilityJudgmentConfidence": "70-85%",
+    "modelSubstitutionConfidence": "40-60%",
+    "exactModelIdentityConfidence": "20-40%",
+    "flags": [
+      {
+        "level": "high",
+        "text": "1 model(s) showed high-risk anomalies."
+      },
+      {
+        "level": "high",
+        "text": "1 model(s) had core chat failures or clearly ignored token limits."
+      }
+    ],
+    "avgLatencyMs": 30008,
+    "successRate": "0/9",
+    "testedModelCount": 1,
+    "skippedModelCount": 0,
+    "finalConclusion": "Estimated relay dilution/opacity risk is 98% (Strongly avoid). Recommendation: Do not use this relay unless you are deliberately testing a bad or opaque endpoint.",
+    "recommendation": "Do not use this relay unless you are deliberately testing a bad or opaque endpoint.",
+    "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+  },
+  "id": "2026-07-10T11-18-20-831Z-55ai-vibecoding-auto",
+  "fileName": "2026-07-10T11-18-20-831Z-55ai-vibecoding-auto.json",
+  "savedAt": "2026-07-10T11:18:20.831Z"
+}

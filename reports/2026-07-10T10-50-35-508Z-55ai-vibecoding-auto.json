@@ -1,0 +1,602 @@
+{
+  "type": "auto",
+  "testedAt": "2026-07-10T10:50:35.506Z",
+  "siteName": "55AI VibeCoding",
+  "originalBaseUrl": "https://55ai.xyz",
+  "resolvedBaseUrl": "https://55ai.xyz",
+  "autoFixedBaseUrl": false,
+  "endpoint": "https://55ai.xyz/chat/completions",
+  "modelsResult": {
+    "ok": true,
+    "status": 200,
+    "elapsedMs": 307,
+    "models": [
+      "gpt-5.5",
+      "gpt-5.4",
+      "gpt-5.3-codex-spark"
+    ],
+    "error": null
+  },
+  "selectedModels": [
+    "gpt-5.5",
+    "gpt-5.4",
+    "gpt-5.3-codex-spark"
+  ],
+  "missingRequestedModels": [],
+  "modelReports": [
+    {
+      "testedAt": "2026-07-10T10:48:12.405Z",
+      "siteName": "55AI VibeCoding",
+      "originalBaseUrl": "https://55ai.xyz",
+      "resolvedBaseUrl": "https://55ai.xyz",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://55ai.xyz",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 3
+        }
+      ],
+      "endpoint": "https://55ai.xyz/chat/completions",
+      "model": "gpt-5.5",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 28237,
+          "requestId": "ecdfc269-4341-4792-8fff-7ff8ede684b8",
+          "expected": "RELAY_TEST_28d934e8",
+          "output": "RELAY_TEST_28d934e8",
+          "responseModel": "gpt-5.5",
+          "usage": {
+            "prompt_tokens": 4400,
+            "completion_tokens": 13,
+            "total_tokens": 4413,
+            "prompt_tokens_details": {
+              "cached_tokens": 3840
+            }
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": false,
+          "samples": [
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30012,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30012,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30012,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            }
+          ],
+          "elapsedMs": 30012,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30011,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30011,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30011,
+          "firstByteMs": null,
+          "firstTokenMs": null,
+          "chunks": 0,
+          "output": "",
+          "error": "Request timed out"
+        }
+      ],
+      "assessment": {
+        "verdict": "suspicious",
+        "flags": [
+          {
+            "level": "medium",
+            "text": "Repeatability probe failed for every sample."
+          },
+          {
+            "level": "medium",
+            "text": "Tiny prompt reported very high prompt_tokens (4400)."
+          },
+          {
+            "level": "low",
+            "text": "max_tokens pass-through probe failed; treated as parameter compatibility noise unless other core probes also fail."
+          },
+          {
+            "level": "low",
+            "text": "max_completion_tokens pass-through probe failed; treated as parameter compatibility noise unless other core probes also fail."
+          },
+          {
+            "level": "low",
+            "text": "Streaming probe failed; treated as compatibility or reliability signal, not model-substitution proof."
+          }
+        ],
+        "avgLatencyMs": 29758,
+        "successRate": "1/5",
+        "dilutionProbability": 65,
+        "riskBand": "50-69%",
+        "riskLabel": "clearly_suspicious",
+        "confidence": "low",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 18,
+            "reason": "repeat_probe_failed"
+          },
+          {
+            "points": 22,
+            "reason": "tiny_prompt_high_prompt_tokens"
+          },
+          {
+            "points": 3,
+            "reason": "max_tokens_probe_failed"
+          },
+          {
+            "points": 3,
+            "reason": "max_completion_tokens_probe_failed"
+          },
+          {
+            "points": 4,
+            "reason": "stream_probe_failed"
+          },
+          {
+            "points": 10,
+            "reason": "very_slow_average_latency"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 65% (Clearly suspicious). Recommendation: Do not recharge much or rely on it long term; use only if you accept quality and routing risk.",
+        "recommendation": "Do not recharge much or rely on it long term; use only if you accept quality and routing risk.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T10:49:43.284Z",
+      "siteName": "55AI VibeCoding",
+      "originalBaseUrl": "https://55ai.xyz",
+      "resolvedBaseUrl": "https://55ai.xyz",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://55ai.xyz",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 3
+        }
+      ],
+      "endpoint": "https://55ai.xyz/chat/completions",
+      "model": "gpt-5.4",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30006,
+          "requestId": "",
+          "expected": "RELAY_TEST_42eb42bb",
+          "output": "",
+          "responseModel": "",
+          "usage": null,
+          "usageMissing": false,
+          "error": "Request timed out"
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": false,
+          "samples": [
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30011,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30010,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30010,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            }
+          ],
+          "elapsedMs": 30010,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30015,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30015,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30015,
+          "firstByteMs": null,
+          "firstTokenMs": null,
+          "chunks": 0,
+          "output": "",
+          "error": "Request timed out"
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "Core chat completion probe failed for this model."
+          },
+          {
+            "level": "medium",
+            "text": "Repeatability probe failed for every sample."
+          },
+          {
+            "level": "low",
+            "text": "max_tokens pass-through probe failed; treated as parameter compatibility noise unless other core probes also fail."
+          },
+          {
+            "level": "low",
+            "text": "max_completion_tokens pass-through probe failed; treated as parameter compatibility noise unless other core probes also fail."
+          },
+          {
+            "level": "low",
+            "text": "Streaming probe failed; treated as compatibility or reliability signal, not model-substitution proof."
+          }
+        ],
+        "avgLatencyMs": 30012,
+        "successRate": "0/5",
+        "dilutionProbability": 98,
+        "riskBand": "86%+",
+        "riskLabel": "strong_avoid",
+        "confidence": "low",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 70,
+            "reason": "core_chat_probe_failed"
+          },
+          {
+            "points": 18,
+            "reason": "repeat_probe_failed"
+          },
+          {
+            "points": 3,
+            "reason": "max_tokens_probe_failed"
+          },
+          {
+            "points": 3,
+            "reason": "max_completion_tokens_probe_failed"
+          },
+          {
+            "points": 4,
+            "reason": "stream_probe_failed"
+          },
+          {
+            "points": 10,
+            "reason": "very_slow_average_latency"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 98% (Strongly avoid). Recommendation: Do not use this relay unless you are deliberately testing a bad or opaque endpoint.",
+        "recommendation": "Do not use this relay unless you are deliberately testing a bad or opaque endpoint.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T10:50:35.506Z",
+      "siteName": "55AI VibeCoding",
+      "originalBaseUrl": "https://55ai.xyz",
+      "resolvedBaseUrl": "https://55ai.xyz",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://55ai.xyz",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 3
+        }
+      ],
+      "endpoint": "https://55ai.xyz/chat/completions",
+      "model": "gpt-5.3-codex-spark",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 6183,
+          "requestId": "1d71c476-b5ff-4054-b0ad-7c0b8015e606",
+          "expected": "RELAY_TEST_f55713dc",
+          "output": "",
+          "responseModel": "gpt-5.3-codex-spark",
+          "usage": {
+            "prompt_tokens": 2130,
+            "completion_tokens": 2793,
+            "total_tokens": 4923
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": false,
+          "samples": [
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30011,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30011,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30011,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            }
+          ],
+          "elapsedMs": 30011,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 14465,
+          "output": "",
+          "completionTokens": 1594,
+          "usage": {
+            "prompt_tokens": 2132,
+            "completion_tokens": 1594,
+            "total_tokens": 3726,
+            "prompt_tokens_details": {
+              "cached_tokens": 1792
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 14023,
+          "output": "",
+          "completionTokens": 1857,
+          "usage": {
+            "prompt_tokens": 2132,
+            "completion_tokens": 1857,
+            "total_tokens": 3989,
+            "prompt_tokens_details": {
+              "cached_tokens": 1792
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 13510,
+          "firstByteMs": 12420,
+          "firstTokenMs": 13449,
+          "chunks": 3,
+          "output": "STREAM_OK\n",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "medium",
+            "text": "Repeatability probe failed for every sample."
+          },
+          {
+            "level": "low",
+            "text": "Exact-output probe did not match exactly; this is weak evidence because models can still paraphrase at temperature=0."
+          },
+          {
+            "level": "medium",
+            "text": "Tiny prompt reported very high prompt_tokens (2130)."
+          },
+          {
+            "level": "high",
+            "text": "max_tokens pass-through appears clearly ignored; output far exceeds a 12-token cap."
+          },
+          {
+            "level": "high",
+            "text": "max_completion_tokens pass-through appears clearly ignored; output far exceeds a 12-token cap."
+          },
+          {
+            "level": "medium",
+            "text": "Streaming first token is slow (13449 ms)."
+          }
+        ],
+        "avgLatencyMs": 19745,
+        "successRate": "4/5",
+        "dilutionProbability": 98,
+        "riskBand": "86%+",
+        "riskLabel": "strong_avoid",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 18,
+            "reason": "repeat_probe_failed"
+          },
+          {
+            "points": 5,
+            "reason": "exact_output_mismatch"
+          },
+          {
+            "points": 12,
+            "reason": "tiny_prompt_high_prompt_tokens"
+          },
+          {
+            "points": 52,
+            "reason": "token_limit_clearly_ignored"
+          },
+          {
+            "points": 52,
+            "reason": "token_limit_clearly_ignored"
+          },
+          {
+            "points": 8,
+            "reason": "stream_first_token_slow"
+          },
+          {
+            "points": 5,
+            "reason": "slow_average_latency"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 98% (Strongly avoid). Recommendation: Do not use this relay unless you are deliberately testing a bad or opaque endpoint.",
+        "recommendation": "Do not use this relay unless you are deliberately testing a bad or opaque endpoint.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    }
+  ],
+  "repeats": 3,
+  "finalAssessment": {
+    "verdict": "high_risk",
+    "dilutionProbability": 94,
+    "riskBand": "86%+",
+    "riskLabel": "strong_avoid",
+    "averageModelProbability": 87,
+    "maxModelProbability": 98,
+    "confidence": "medium",
+    "reliabilityJudgmentConfidence": "70-85%",
+    "modelSubstitutionConfidence": "40-60%",
+    "exactModelIdentityConfidence": "20-40%",
+    "flags": [
+      {
+        "level": "high",
+        "text": "2 model(s) showed high-risk anomalies."
+      },
+      {
+        "level": "medium",
+        "text": "1 model(s) showed suspicious signals."
+      },
+      {
+        "level": "high",
+        "text": "2 model(s) had core chat failures or clearly ignored token limits."
+      }
+    ],
+    "avgLatencyMs": 26505,
+    "successRate": "5/15",
+    "testedModelCount": 3,
+    "skippedModelCount": 0,
+    "finalConclusion": "Estimated relay dilution/opacity risk is 94% (Strongly avoid). Recommendation: Do not use this relay unless you are deliberately testing a bad or opaque endpoint.",
+    "recommendation": "Do not use this relay unless you are deliberately testing a bad or opaque endpoint.",
+    "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+  },
+  "id": "2026-07-10T10-50-35-508Z-55ai-vibecoding-auto",
+  "fileName": "2026-07-10T10-50-35-508Z-55ai-vibecoding-auto.json",
+  "savedAt": "2026-07-10T10:50:35.508Z"
+}

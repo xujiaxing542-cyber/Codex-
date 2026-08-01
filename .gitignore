@@ -1,0 +1,52 @@
+# Local backups and runtime data
+_Codex-Local-Backup/
+.tmp/
+.codex/
+__pycache__/
+node_modules/
+.venv/
+venv/
+.pytest_cache/
+dist/
+build/
+
+# Screenshots and generated media
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.mp4
+*.mov
+
+# Logs and transient outputs
+*.log
+*.out
+*.err
+*.pid
+
+# Credentials and private configuration
+.env
+.env.*
+*.pem
+*.key
+*password*
+*passwd*
+*secret*
+*token*
+*cookie*
+known_hosts
+Tools/SSH/
+Tools/RackNerd/
+Tools/RackNerd/RackNerd-SS-443.yaml
+Tools/RackNerd/RackNerd-SS-password.txt
+Tools/RackNerd/RackNerd-SS-443-uri.txt
+Tools/RackNerd/RackNerd-SS-443-配置URL.txt
+Tools/RackNerd/RackNerd-VLESS-Reality.txt
+Tools/RackNerd/RackNerd-VLESS-Reality.yaml
+
+# Build/package artifacts
+*.msi
+*.exe
+*.zip
+*.7z

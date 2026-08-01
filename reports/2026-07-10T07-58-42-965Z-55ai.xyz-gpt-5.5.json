@@ -1,0 +1,133 @@
+{
+  "testedAt": "2026-07-10T07:58:42.962Z",
+  "endpoint": "https://55ai.xyz/chat/completions",
+  "model": "gpt-5.5",
+  "results": [
+    {
+      "id": "exact",
+      "name": "Exact output",
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 35351,
+      "requestId": "3d449c3a-fde9-473a-a042-6edd1fca6dfb, b0c61ffd-b649-47cc-8df8-e73f0f973c3c",
+      "expected": "RELAY_TEST_eb412e2e",
+      "output": "RELAY_TEST_eb412e2e",
+      "responseModel": "gpt-5.5",
+      "usage": {
+        "prompt_tokens": 4400,
+        "completion_tokens": 13,
+        "total_tokens": 4413,
+        "prompt_tokens_details": {
+          "cached_tokens": 3840
+        }
+      },
+      "usageMissing": false,
+      "error": null
+    },
+    {
+      "id": "repeat",
+      "name": "temperature=0 repeatability",
+      "ok": false,
+      "samples": [
+        {
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 45011,
+          "output": "",
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 45011,
+          "output": "",
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 45022,
+          "output": "",
+          "usage": null,
+          "error": "Request timed out"
+        }
+      ],
+      "elapsedMs": 45015,
+      "minSimilarity": 1,
+      "outputs": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "max_tokens",
+      "name": "max_tokens pass-through",
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 42772,
+      "output": "",
+      "completionTokens": 796,
+      "usage": {
+        "prompt_tokens": 5072,
+        "completion_tokens": 796,
+        "total_tokens": 5868,
+        "prompt_tokens_details": {
+          "cached_tokens": 4608
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "max_completion_tokens",
+      "name": "max_completion_tokens pass-through",
+      "ok": false,
+      "status": 0,
+      "elapsedMs": 45002,
+      "output": "",
+      "completionTokens": null,
+      "usage": null,
+      "error": "Request timed out"
+    },
+    {
+      "id": "stream",
+      "name": "Streaming first token",
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 5328,
+      "firstByteMs": 4551,
+      "firstTokenMs": 5180,
+      "chunks": 3,
+      "output": "STREAM_OK",
+      "error": null
+    }
+  ],
+  "assessment": {
+    "verdict": "high_risk",
+    "flags": [
+      {
+        "level": "high",
+        "text": "One or more probes failed or returned non-2xx responses."
+      },
+      {
+        "level": "medium",
+        "text": "Tiny prompt reported very high prompt_tokens (4400)."
+      },
+      {
+        "level": "high",
+        "text": "max_tokens pass-through appears ignored; output exceeds a 12-token cap."
+      },
+      {
+        "level": "medium",
+        "text": "Streaming first token is slow (5180 ms)."
+      }
+    ],
+    "avgLatencyMs": 37642,
+    "successRate": "3/5"
+  },
+  "id": "2026-07-10T07-58-42-965Z-55ai.xyz-gpt-5.5",
+  "fileName": "2026-07-10T07-58-42-965Z-55ai.xyz-gpt-5.5.json",
+  "savedAt": "2026-07-10T07:58:42.965Z"
+}

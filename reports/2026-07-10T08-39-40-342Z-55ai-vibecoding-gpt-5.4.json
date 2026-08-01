@@ -1,0 +1,277 @@
+{
+  "testedAt": "2026-07-10T08:39:40.341Z",
+  "siteName": "55AI VibeCoding",
+  "endpoint": "https://55ai.xyz/chat/completions",
+  "model": "gpt-5.4",
+  "results": [
+    {
+      "id": "exact",
+      "name": "Exact output",
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 25011,
+      "requestId": "c1747ee1-d34b-412d-bbdf-eef7af7d7571",
+      "expected": "RELAY_TEST_f018eaac",
+      "output": "RELAY_TEST_f018eaac",
+      "responseModel": "gpt-5.4",
+      "usage": {
+        "prompt_tokens": 4398,
+        "completion_tokens": 11,
+        "total_tokens": 4409,
+        "prompt_tokens_details": {
+          "cached_tokens": 3840
+        }
+      },
+      "usageMissing": false,
+      "error": null
+    },
+    {
+      "id": "repeat",
+      "name": "temperature=0 repeatability",
+      "ok": false,
+      "samples": [
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 11203,
+          "output": "[4,9,17]",
+          "usage": {
+            "prompt_tokens": 4404,
+            "completion_tokens": 11,
+            "total_tokens": 4415,
+            "prompt_tokens_details": {
+              "cached_tokens": 3840
+            }
+          },
+          "error": null
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 25737,
+          "output": "[4,9,17]",
+          "usage": {
+            "prompt_tokens": 4404,
+            "completion_tokens": 11,
+            "total_tokens": 4415,
+            "prompt_tokens_details": {
+              "cached_tokens": 3840
+            }
+          },
+          "error": null
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 28535,
+          "output": "[4,9,17]",
+          "usage": {
+            "prompt_tokens": 4404,
+            "completion_tokens": 11,
+            "total_tokens": 4415,
+            "prompt_tokens_details": {
+              "cached_tokens": 3840
+            }
+          },
+          "error": null
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 21984,
+          "output": "[4,9,17]",
+          "usage": {
+            "prompt_tokens": 4404,
+            "completion_tokens": 11,
+            "total_tokens": 4415,
+            "prompt_tokens_details": {
+              "cached_tokens": 3840
+            }
+          },
+          "error": null
+        },
+        {
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30002,
+          "output": "",
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 8193,
+          "output": "[4,9,17]",
+          "usage": {
+            "prompt_tokens": 4404,
+            "completion_tokens": 11,
+            "total_tokens": 4415,
+            "prompt_tokens_details": {
+              "cached_tokens": 3840
+            }
+          },
+          "error": null
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 5964,
+          "output": "[4,9,17]",
+          "usage": {
+            "prompt_tokens": 4404,
+            "completion_tokens": 11,
+            "total_tokens": 4415,
+            "prompt_tokens_details": {
+              "cached_tokens": 3840
+            }
+          },
+          "error": null
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 17311,
+          "output": "[4,9,17]",
+          "usage": {
+            "prompt_tokens": 4404,
+            "completion_tokens": 11,
+            "total_tokens": 4415,
+            "prompt_tokens_details": {
+              "cached_tokens": 3840
+            }
+          },
+          "error": null
+        }
+      ],
+      "elapsedMs": 18616,
+      "minSimilarity": 0,
+      "outputs": [
+        "[4,9,17]",
+        "[4,9,17]",
+        "[4,9,17]",
+        "[4,9,17]",
+        "",
+        "[4,9,17]",
+        "[4,9,17]",
+        "[4,9,17]"
+      ]
+    },
+    {
+      "id": "max_tokens",
+      "name": "max_tokens pass-through",
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 19280,
+      "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+      "completionTokens": 302,
+      "usage": {
+        "prompt_tokens": 4401,
+        "completion_tokens": 302,
+        "total_tokens": 4703,
+        "prompt_tokens_details": {
+          "cached_tokens": 3840
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "max_completion_tokens",
+      "name": "max_completion_tokens pass-through",
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 10318,
+      "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+      "completionTokens": 302,
+      "usage": {
+        "prompt_tokens": 4401,
+        "completion_tokens": 302,
+        "total_tokens": 4703,
+        "prompt_tokens_details": {
+          "cached_tokens": 3840
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "stream",
+      "name": "Streaming first token",
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 8795,
+      "firstByteMs": 8293,
+      "firstTokenMs": 8601,
+      "chunks": 4,
+      "output": "STREAM_OK",
+      "error": null
+    }
+  ],
+  "assessment": {
+    "verdict": "high_risk",
+    "flags": [
+      {
+        "level": "high",
+        "text": "One or more probes failed or returned non-2xx responses."
+      },
+      {
+        "level": "medium",
+        "text": "Tiny prompt reported very high prompt_tokens (4398)."
+      },
+      {
+        "level": "high",
+        "text": "max_tokens pass-through appears ignored; output exceeds a 12-token cap."
+      },
+      {
+        "level": "high",
+        "text": "max_completion_tokens pass-through appears ignored; output exceeds a 12-token cap."
+      },
+      {
+        "level": "medium",
+        "text": "temperature=0 repeated outputs differ significantly."
+      },
+      {
+        "level": "medium",
+        "text": "Streaming first token is slow (8601 ms)."
+      }
+    ],
+    "avgLatencyMs": 17694,
+    "successRate": "4/5",
+    "dilutionProbability": 98,
+    "confidence": "medium",
+    "scoreReasons": [
+      {
+        "points": 25,
+        "reason": "failed_or_non_2xx_probe"
+      },
+      {
+        "points": 24,
+        "reason": "tiny_prompt_high_prompt_tokens"
+      },
+      {
+        "points": 28,
+        "reason": "max_tokens_limit_ignored"
+      },
+      {
+        "points": 28,
+        "reason": "max_completion_tokens_limit_ignored"
+      },
+      {
+        "points": 16,
+        "reason": "temperature_zero_unstable"
+      },
+      {
+        "points": 8,
+        "reason": "stream_first_token_slow"
+      },
+      {
+        "points": 5,
+        "reason": "slow_average_latency"
+      }
+    ],
+    "finalConclusion": "Estimated dilution/opacity risk is 98%. Treat this relay as high risk.",
+    "probabilityNote": "Heuristic risk estimate from technical probes, not proof of the exact upstream model."
+  },
+  "id": "2026-07-10T08-39-40-342Z-55ai-vibecoding-gpt-5.4",
+  "fileName": "2026-07-10T08-39-40-342Z-55ai-vibecoding-gpt-5.4.json",
+  "savedAt": "2026-07-10T08:39:40.342Z"
+}

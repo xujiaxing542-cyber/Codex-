@@ -1,0 +1,1676 @@
+{
+  "type": "auto",
+  "testedAt": "2026-07-10T09:19:17.471Z",
+  "siteName": "鑫旺NeKoAPI",
+  "originalBaseUrl": "https://api.x1998822.xyz",
+  "resolvedBaseUrl": "https://api.x1998822.xyz/v1",
+  "autoFixedBaseUrl": true,
+  "endpoint": "https://api.x1998822.xyz/v1/chat/completions",
+  "modelsResult": {
+    "ok": true,
+    "status": 200,
+    "elapsedMs": 160,
+    "models": [
+      "gpt-5.6-luna",
+      "gpt-5.6-sol",
+      "gpt-5.6-terra",
+      "gpt-5.5",
+      "gpt-5.4",
+      "gpt-5.4-mini",
+      "codex-auto-review"
+    ],
+    "error": null
+  },
+  "modelReports": [
+    {
+      "testedAt": "2026-07-10T09:16:39.740Z",
+      "siteName": "鑫旺NeKoAPI",
+      "originalBaseUrl": "https://api.x1998822.xyz/v1",
+      "resolvedBaseUrl": "https://api.x1998822.xyz/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://api.x1998822.xyz/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 7
+        }
+      ],
+      "endpoint": "https://api.x1998822.xyz/v1/chat/completions",
+      "model": "gpt-5.6-luna",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30011,
+          "requestId": "",
+          "expected": "RELAY_TEST_db4316e4",
+          "output": "",
+          "responseModel": "",
+          "usage": null,
+          "usageMissing": false,
+          "error": "Request timed out"
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": false,
+          "samples": [
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30010,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30008,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30007,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30006,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30005,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30005,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30004,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            },
+            {
+              "ok": false,
+              "status": 0,
+              "elapsedMs": 30008,
+              "output": "",
+              "usage": null,
+              "error": "Request timed out"
+            }
+          ],
+          "elapsedMs": 30007,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30017,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 28114,
+          "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 26,
+            "completion_tokens": 12,
+            "total_tokens": 38,
+            "completion_tokens_details": {
+              "reasoning_tokens": 14
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30018,
+          "firstByteMs": null,
+          "firstTokenMs": null,
+          "chunks": 0,
+          "output": "",
+          "error": "Request timed out"
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "One or more probes failed or returned non-2xx responses."
+          },
+          {
+            "level": "high",
+            "text": "max_completion_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          }
+        ],
+        "avgLatencyMs": 29851,
+        "successRate": "1/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "low",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 25,
+            "reason": "failed_or_non_2xx_probe"
+          },
+          {
+            "points": 28,
+            "reason": "max_completion_tokens_limit_ignored"
+          },
+          {
+            "points": 10,
+            "reason": "very_slow_average_latency"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:17:27.370Z",
+      "siteName": "鑫旺NeKoAPI",
+      "originalBaseUrl": "https://api.x1998822.xyz/v1",
+      "resolvedBaseUrl": "https://api.x1998822.xyz/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://api.x1998822.xyz/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 7
+        }
+      ],
+      "endpoint": "https://api.x1998822.xyz/v1/chat/completions",
+      "model": "gpt-5.6-sol",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30014,
+          "requestId": "",
+          "expected": "RELAY_TEST_6b51a61e",
+          "output": "",
+          "responseModel": "",
+          "usage": null,
+          "usageMissing": false,
+          "error": "Request timed out"
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 3191,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 3261,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2723,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2099,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 7451,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 3933,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 4399,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2865,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 3740,
+          "minSimilarity": 1,
+          "outputs": [
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]"
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 7571,
+          "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 21,
+            "completion_tokens": 12,
+            "total_tokens": 33
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 9175,
+          "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 21,
+            "completion_tokens": 12,
+            "total_tokens": 33
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2999,
+          "firstByteMs": 2818,
+          "firstTokenMs": 2819,
+          "chunks": 10,
+          "output": "STREAM_OK",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "One or more probes failed or returned non-2xx responses."
+          },
+          {
+            "level": "high",
+            "text": "max_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          },
+          {
+            "level": "high",
+            "text": "max_completion_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          }
+        ],
+        "avgLatencyMs": 6640,
+        "successRate": "4/5",
+        "dilutionProbability": 91,
+        "riskBand": "86%+",
+        "riskLabel": "strong_avoid",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 25,
+            "reason": "failed_or_non_2xx_probe"
+          },
+          {
+            "points": 28,
+            "reason": "max_tokens_limit_ignored"
+          },
+          {
+            "points": 28,
+            "reason": "max_completion_tokens_limit_ignored"
+          },
+          {
+            "points": 5,
+            "reason": "slow_average_latency"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 91% (Strongly avoid). Recommendation: Do not use this relay unless you are deliberately testing a bad or opaque endpoint.",
+        "recommendation": "Do not use this relay unless you are deliberately testing a bad or opaque endpoint.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:17:48.551Z",
+      "siteName": "鑫旺NeKoAPI",
+      "originalBaseUrl": "https://api.x1998822.xyz/v1",
+      "resolvedBaseUrl": "https://api.x1998822.xyz/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://api.x1998822.xyz/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 7
+        }
+      ],
+      "endpoint": "https://api.x1998822.xyz/v1/chat/completions",
+      "model": "gpt-5.6-terra",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 6375,
+          "requestId": "da0e469c-55d2-43a4-98ac-04c360b98a51, 93612229-fd0d-469e-8cf7-5292e8c014b0",
+          "expected": "RELAY_TEST_7b59277c",
+          "output": "RELAY_TEST_7b59277c",
+          "responseModel": "gpt-5.6-terra",
+          "usage": {
+            "prompt_tokens": 14,
+            "completion_tokens": 5,
+            "total_tokens": 19
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 4457,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2618,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 3990,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 3035,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2499,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 3352,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 3945,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 3964,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 3483,
+          "minSimilarity": 1,
+          "outputs": [
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]"
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 9331,
+          "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 21,
+            "completion_tokens": 12,
+            "total_tokens": 33
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 9791,
+          "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 21,
+            "completion_tokens": 12,
+            "total_tokens": 33
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 3759,
+          "firstByteMs": 2178,
+          "firstTokenMs": 3313,
+          "chunks": 6,
+          "output": "STREAM_OK",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "max_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          },
+          {
+            "level": "high",
+            "text": "max_completion_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          }
+        ],
+        "avgLatencyMs": 4760,
+        "successRate": "5/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 28,
+            "reason": "max_tokens_limit_ignored"
+          },
+          {
+            "points": 28,
+            "reason": "max_completion_tokens_limit_ignored"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:18:21.004Z",
+      "siteName": "鑫旺NeKoAPI",
+      "originalBaseUrl": "https://api.x1998822.xyz/v1",
+      "resolvedBaseUrl": "https://api.x1998822.xyz/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://api.x1998822.xyz/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 7
+        }
+      ],
+      "endpoint": "https://api.x1998822.xyz/v1/chat/completions",
+      "model": "gpt-5.5",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 5891,
+          "requestId": "86af6cb4-c010-4e7a-8b6d-bcf8841372d0, 9b7fe46e-e016-4ad7-96a3-98f4ba30be68",
+          "expected": "RELAY_TEST_5cec1942",
+          "output": "RELAY_TEST_5cec1942",
+          "responseModel": "gpt-5.5",
+          "usage": {
+            "prompt_tokens": 18,
+            "completion_tokens": 5,
+            "total_tokens": 23,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 9
+            }
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2733,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 13,
+                "total_tokens": 39
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 4183,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 13,
+                "total_tokens": 39
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 18081,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 13,
+                "total_tokens": 39
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2611,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 13,
+                "total_tokens": 39
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 5698,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 13,
+                "total_tokens": 39
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2548,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 13,
+                "total_tokens": 39
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2636,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 13,
+                "total_tokens": 39
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2805,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 13,
+                "total_tokens": 39
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 5162,
+          "minSimilarity": 1,
+          "outputs": [
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]"
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 7948,
+          "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 21,
+            "completion_tokens": 12,
+            "total_tokens": 33
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 7896,
+          "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 21,
+            "completion_tokens": 12,
+            "total_tokens": 33
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2877,
+          "firstByteMs": 1756,
+          "firstTokenMs": 2730,
+          "chunks": 8,
+          "output": "STREAM_OK",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "max_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          },
+          {
+            "level": "high",
+            "text": "max_completion_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          }
+        ],
+        "avgLatencyMs": 5492,
+        "successRate": "5/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 28,
+            "reason": "max_tokens_limit_ignored"
+          },
+          {
+            "points": 28,
+            "reason": "max_completion_tokens_limit_ignored"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:18:38.875Z",
+      "siteName": "鑫旺NeKoAPI",
+      "originalBaseUrl": "https://api.x1998822.xyz/v1",
+      "resolvedBaseUrl": "https://api.x1998822.xyz/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://api.x1998822.xyz/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 7
+        }
+      ],
+      "endpoint": "https://api.x1998822.xyz/v1/chat/completions",
+      "model": "gpt-5.4",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2021,
+          "requestId": "6e54b8ab-f6fe-42ad-96b1-1066f832f2d9, e321a480-1f85-4cf9-bbc8-e1558497a23d",
+          "expected": "RELAY_TEST_879db940",
+          "output": "RELAY_TEST_879db940",
+          "responseModel": "gpt-5.4",
+          "usage": {
+            "prompt_tokens": 14,
+            "completion_tokens": 11,
+            "total_tokens": 25
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2803,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 4310,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 1880,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2887,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2003,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 3688,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2475,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 1910,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 2745,
+          "minSimilarity": 1,
+          "outputs": [
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]"
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 10003,
+          "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 21,
+            "completion_tokens": 12,
+            "total_tokens": 33
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 7413,
+          "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 21,
+            "completion_tokens": 12,
+            "total_tokens": 33
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2788,
+          "firstByteMs": 2294,
+          "firstTokenMs": 2631,
+          "chunks": 9,
+          "output": "STREAM_OK",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "max_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          },
+          {
+            "level": "high",
+            "text": "max_completion_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          }
+        ],
+        "avgLatencyMs": 3682,
+        "successRate": "5/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 28,
+            "reason": "max_tokens_limit_ignored"
+          },
+          {
+            "points": 28,
+            "reason": "max_completion_tokens_limit_ignored"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:18:58.528Z",
+      "siteName": "鑫旺NeKoAPI",
+      "originalBaseUrl": "https://api.x1998822.xyz/v1",
+      "resolvedBaseUrl": "https://api.x1998822.xyz/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://api.x1998822.xyz/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 7
+        }
+      ],
+      "endpoint": "https://api.x1998822.xyz/v1/chat/completions",
+      "model": "gpt-5.4-mini",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 9059,
+          "requestId": "93b7b703-31f0-4673-8585-b457c39e135f, b46b1d6d-9fcd-41d0-8d87-42bb02b939a7",
+          "expected": "RELAY_TEST_8d5e3b07",
+          "output": "RELAY_TEST_8d5e3b07",
+          "responseModel": "gpt-5.4-mini",
+          "usage": {
+            "prompt_tokens": 14,
+            "completion_tokens": 5,
+            "total_tokens": 19
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2478,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 31,
+                "completion_tokens": 11,
+                "total_tokens": 42,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2500,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 31,
+                "completion_tokens": 11,
+                "total_tokens": 42,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2480,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 31,
+                "completion_tokens": 11,
+                "total_tokens": 42,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2491,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 31,
+                "completion_tokens": 11,
+                "total_tokens": 42,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 3695,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 31,
+                "completion_tokens": 11,
+                "total_tokens": 42,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2493,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 31,
+                "completion_tokens": 11,
+                "total_tokens": 42,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 1811,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 31,
+                "completion_tokens": 11,
+                "total_tokens": 42,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2486,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 31,
+                "completion_tokens": 11,
+                "total_tokens": 42,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 2554,
+          "minSimilarity": 1,
+          "outputs": [
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]"
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 5663,
+          "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 26,
+            "completion_tokens": 12,
+            "total_tokens": 38,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 4251,
+          "output": "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 26,
+            "completion_tokens": 12,
+            "total_tokens": 38,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2004,
+          "firstByteMs": 1845,
+          "firstTokenMs": 1845,
+          "chunks": 7,
+          "output": "STREAM_OK",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "max_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          },
+          {
+            "level": "high",
+            "text": "max_completion_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          }
+        ],
+        "avgLatencyMs": 3451,
+        "successRate": "5/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 28,
+            "reason": "max_tokens_limit_ignored"
+          },
+          {
+            "points": 28,
+            "reason": "max_completion_tokens_limit_ignored"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:19:17.471Z",
+      "siteName": "鑫旺NeKoAPI",
+      "originalBaseUrl": "https://api.x1998822.xyz/v1",
+      "resolvedBaseUrl": "https://api.x1998822.xyz/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://api.x1998822.xyz/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 7
+        }
+      ],
+      "endpoint": "https://api.x1998822.xyz/v1/chat/completions",
+      "model": "codex-auto-review",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 4471,
+          "requestId": "92a3b185-2598-4e68-b735-8aa6aa1df8c8, c44e83ae-68a7-4521-8f1d-c9150968468d",
+          "expected": "RELAY_TEST_bc90d671",
+          "output": "RELAY_TEST_bc90d671",
+          "responseModel": "codex-auto-review",
+          "usage": {
+            "prompt_tokens": 14,
+            "completion_tokens": 11,
+            "total_tokens": 25
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2474,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2545,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2465,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2378,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2463,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 5151,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2548,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2716,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 11,
+                "total_tokens": 37
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 2843,
+          "minSimilarity": 1,
+          "outputs": [
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]",
+            "[4,9,17]"
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 8351,
+          "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 26,
+            "completion_tokens": 12,
+            "total_tokens": 38,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 8719,
+          "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 26,
+            "completion_tokens": 12,
+            "total_tokens": 38,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2466,
+          "firstByteMs": 1890,
+          "firstTokenMs": 2461,
+          "chunks": 9,
+          "output": "STREAM_OK",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "max_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          },
+          {
+            "level": "high",
+            "text": "max_completion_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          }
+        ],
+        "avgLatencyMs": 3896,
+        "successRate": "5/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 28,
+            "reason": "max_tokens_limit_ignored"
+          },
+          {
+            "points": 28,
+            "reason": "max_completion_tokens_limit_ignored"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    }
+  ],
+  "finalAssessment": {
+    "verdict": "high_risk",
+    "dilutionProbability": 85,
+    "riskBand": "70-85%",
+    "riskLabel": "high_risk",
+    "averageModelProbability": 73,
+    "maxModelProbability": 91,
+    "confidence": "medium",
+    "reliabilityJudgmentConfidence": "70-85%",
+    "modelSubstitutionConfidence": "40-60%",
+    "exactModelIdentityConfidence": "20-40%",
+    "flags": [
+      {
+        "level": "high",
+        "text": "7 model(s) showed high-risk anomalies."
+      },
+      {
+        "level": "high",
+        "text": "2 model(s) had failed probes or timeouts."
+      }
+    ],
+    "avgLatencyMs": 8253,
+    "successRate": "30/35",
+    "finalConclusion": "Estimated relay dilution/opacity risk is 85% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+    "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+    "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+  },
+  "id": "2026-07-10T09-19-17-472Z-nekoapi-auto",
+  "fileName": "2026-07-10T09-19-17-472Z-nekoapi-auto.json",
+  "savedAt": "2026-07-10T09:19:17.472Z"
+}

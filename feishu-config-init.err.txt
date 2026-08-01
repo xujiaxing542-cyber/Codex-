@@ -1,0 +1,17 @@
+{
+  "ok": false,
+  "error": {
+    "type": "config",
+    "subtype": "not_configured",
+    "message": "config init is refused inside hermes context (would create a parallel app and shadow the existing hermes binding)",
+    "hint": "see `lark-cli config bind --help` to bind lark-cli to the Agent's existing app instead. Pass --force-init only if the user explicitly wants a separate app in this workspace."
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.68",
+      "latest": "1.0.74",
+      "message": "lark-cli 1.0.74 available, current 1.0.68, run: lark-cli update"
+    }
+  }
+}

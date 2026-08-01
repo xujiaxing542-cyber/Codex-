@@ -1,0 +1,41 @@
+{
+  "type": "auto",
+  "testedAt": "2026-07-10T09:38:53.372Z",
+  "siteName": "opencode go",
+  "originalBaseUrl": "https://opencode.ai/config.json",
+  "resolvedBaseUrl": "https://opencode.ai/config.json",
+  "autoFixedBaseUrl": false,
+  "endpoint": "https://opencode.ai/config.json/chat/completions",
+  "modelsResult": {
+    "ok": false,
+    "status": 404,
+    "elapsedMs": 371,
+    "models": [],
+    "error": "Expected JSON but received text/html; check whether Base URL should include /v1.\n\n<!DOCTYPE html><html lang=\"en\" dir=\"ltr\" data-locale=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta property=\"og:image\" content=\"/social-share.png\"><meta property=\"twitter:image\" content=\"/social-share.png\"><style>[data-component=\"top\"]{min-height:80px;display:flex;align-items:center}</style><script>window._$HY||(e=>{let t=e=>e&&e.hasAttribute&&(e.hasAttribute(\"data-hk\")?e:t(e.host&&e.host.nodeType?e.host:e.parentNode));[\"click\", \"input\"].forEach((o=>document.addEventListener(o,(o=>{if(!e.events)return;let s=t(o.composedPath&&o.composedPath()[0]||o.target);s&&!e.completed.has(s)&&e.events.push([s,o])}))))})(_$HY={events:[],completed:new WeakSet,r:{},fe(){}});</script><!--xs--><link href=\"/_build/assets/entry-client-VF7ouASi.css\" rel=\"stylesheet\" /><link href=\"/_build/assets/i18n-BMJ0vLHQ.js\" rel=\"modulepreload\" /><link href=\"/_build/assets/index-DtS7IrMJ.js\" rel=\"modulepreload\" /><link href=\"/_build/assets/query-gdQgOhqC.js\" r"
+  },
+  "modelReports": [],
+  "finalAssessment": {
+    "verdict": "high_risk",
+    "dilutionProbability": 80,
+    "riskBand": "70-85%",
+    "riskLabel": "high_risk",
+    "confidence": "low",
+    "reliabilityJudgmentConfidence": "70-85%",
+    "modelSubstitutionConfidence": "40-60%",
+    "exactModelIdentityConfidence": "20-40%",
+    "flags": [
+      {
+        "level": "high",
+        "text": "Could not fetch a usable model list."
+      }
+    ],
+    "avgLatencyMs": null,
+    "successRate": "0/0",
+    "finalConclusion": "Estimated relay dilution/opacity risk is 80% (High risk). Recommendation: model list could not be fetched; check API key, permission, or Base URL.",
+    "recommendation": "Check API key, permission, or Base URL before using this relay.",
+    "probabilityNote": "Heuristic risk estimate for relay transparency and reliability; model tests did not run because no models were available."
+  },
+  "id": "2026-07-10T09-38-53-372Z-opencode-go-auto",
+  "fileName": "2026-07-10T09-38-53-372Z-opencode-go-auto.json",
+  "savedAt": "2026-07-10T09:38:53.372Z"
+}

@@ -1,0 +1,3827 @@
+{
+  "type": "auto",
+  "testedAt": "2026-07-10T09:46:00.829Z",
+  "siteName": "opencode go",
+  "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+  "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+  "autoFixedBaseUrl": false,
+  "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+  "modelsResult": {
+    "ok": true,
+    "status": 200,
+    "elapsedMs": 639,
+    "models": [
+      "minimax-m3",
+      "minimax-m2.7",
+      "minimax-m2.5",
+      "kimi-k2.7-code",
+      "kimi-k2.6",
+      "kimi-k2.5",
+      "glm-5.2",
+      "glm-5.1",
+      "glm-5",
+      "deepseek-v4-pro",
+      "deepseek-v4-flash",
+      "qwen3.7-max",
+      "qwen3.7-plus",
+      "qwen3.6-plus",
+      "qwen3.5-plus",
+      "mimo-v2-pro",
+      "mimo-v2-omni",
+      "mimo-v2.5-pro",
+      "mimo-v2.5",
+      "hy3-preview"
+    ],
+    "error": null
+  },
+  "modelReports": [
+    {
+      "testedAt": "2026-07-10T09:40:23.899Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "minimax-m3",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1627,
+          "requestId": "a18e9b157bf57529-MIA",
+          "expected": "RELAY_TEST_eab2f9d2",
+          "output": "<think>\nThe user is asking me to reply with exactly \"RELAY_TEST_eab2f9d\n</think>\n",
+          "responseModel": "minimax-m3",
+          "usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 20,
+            "total_tokens": 211,
+            "total_characters": 0,
+            "prompt_tokens_details": {
+              "cached_tokens": 114
+            }
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 1883,
+              "output": "<think>\nThe user wants a JSON array of sorted unique values from [17, 4, 9, 4].\n\nUnique values: {17, 4, 9}\nSorted: [4, 9, 17]\n\nReturn only the JSON array.\n</think>\n[4, 9, 17]",
+              "usage": {
+                "prompt_tokens": 194,
+                "completion_tokens": 63,
+                "total_tokens": 257,
+                "total_characters": 0,
+                "prompt_tokens_details": {
+                  "cached_tokens": 114
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2539,
+              "output": "<think>\nThe user wants a JSON array of sorted unique values from [17, 4, 9, 4].\n\nUnique values: 17, 4, 9\nSorted: [4, 9, 17]\n</think>\n[4, 9, 17]",
+              "usage": {
+                "prompt_tokens": 194,
+                "completion_tokens": 57,
+                "total_tokens": 251,
+                "total_characters": 0,
+                "prompt_tokens_details": {
+                  "cached_tokens": 114
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2659,
+              "output": "<think>\nThe user wants a JSON array of sorted unique values from [17, 4, 9, 4].\n\nUnique values: {4, 9, 17}\nSorted: [4, 9, 17]\n\nReturn as JSON array.\n</think>\n[4, 9, 17]",
+              "usage": {
+                "prompt_tokens": 194,
+                "completion_tokens": 62,
+                "total_tokens": 256,
+                "total_characters": 0,
+                "prompt_tokens_details": {
+                  "cached_tokens": 114
+                }
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 2360,
+          "minSimilarity": 0.803,
+          "outputs": [
+            "<think>\nThe user wants a JSON array of sorted unique values from [17, 4, 9, 4].\n\nUnique values: {17, 4, 9}\nSorted: [4, 9, 17]\n\nReturn only the JSON array.\n</think>\n[4, 9, 17]",
+            "<think>\nThe user wants a JSON array of sorted unique values from [17, 4, 9, 4].\n\nUnique values: 17, 4, 9\nSorted: [4, 9, 17]\n</think>\n[4, 9, 17]",
+            "<think>\nThe user wants a JSON array of sorted unique values from [17, 4, 9, 4].\n\nUnique values: {4, 9, 17}\nSorted: [4, 9, 17]\n\nReturn as JSON array.\n</think>\n[4, 9, 17]"
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1467,
+          "output": "<think>\nThe user wants me to write numbers from 1 to\n</think>\n",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 12,
+            "total_tokens": 203,
+            "total_characters": 0,
+            "prompt_tokens_details": {
+              "cached_tokens": 114
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 4004,
+          "output": "<think>\nThe user wants numbers from 1 to 100 separated\n</think>\n",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 12,
+            "total_tokens": 203,
+            "total_characters": 0,
+            "prompt_tokens_details": {
+              "cached_tokens": 114
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1446,
+          "firstByteMs": 1075,
+          "firstTokenMs": 1075,
+          "chunks": 7,
+          "output": "<think>\nThe user is asking me to reply with exactly \"STREAM_OK\". This is a simple request that doesn't require any tools or complex reasoning. I should just output the exact text they requested.\n</think>\n",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "minor_opacity",
+        "flags": [
+          {
+            "level": "medium",
+            "text": "Exact-output probe did not match exactly."
+          },
+          {
+            "level": "medium",
+            "text": "temperature=0 repeated outputs differ significantly."
+          }
+        ],
+        "avgLatencyMs": 2232,
+        "successRate": "5/5",
+        "dilutionProbability": 45,
+        "riskBand": "30-49%",
+        "riskLabel": "low_value_only",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 14,
+            "reason": "exact_output_mismatch"
+          },
+          {
+            "points": 16,
+            "reason": "temperature_zero_unstable"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 45% (Low-value use only). Recommendation: Use only for low-value tasks and retest before serious use.",
+        "recommendation": "Use only for low-value tasks and retest before serious use.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:40:43.021Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "minimax-m2.7",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 3511,
+          "requestId": "a18e9b4bcf8b7529-MIA",
+          "expected": "RELAY_TEST_94fb0cb8",
+          "output": "",
+          "responseModel": "minimax-m2.7",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 20,
+            "total_tokens": 20,
+            "prompt_tokens_details": {
+              "cached_tokens": 36
+            }
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 3231,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 0,
+                "completion_tokens": 80,
+                "total_tokens": 80,
+                "prompt_tokens_details": {
+                  "cached_tokens": 59
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2326,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 0,
+                "completion_tokens": 80,
+                "total_tokens": 80,
+                "prompt_tokens_details": {
+                  "cached_tokens": 36
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 4189,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 0,
+                "completion_tokens": 80,
+                "total_tokens": 80,
+                "prompt_tokens_details": {
+                  "cached_tokens": 59
+                }
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 3249,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1412,
+          "output": "",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 12,
+            "total_tokens": 12,
+            "prompt_tokens_details": {
+              "cached_tokens": 36
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 9160,
+          "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+          "completionTokens": 701,
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 701,
+            "total_tokens": 701,
+            "prompt_tokens_details": {
+              "cached_tokens": 56
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 11021,
+          "firstByteMs": 11009,
+          "firstTokenMs": null,
+          "chunks": 11,
+          "output": "",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "medium",
+            "text": "Exact-output probe did not match exactly."
+          },
+          {
+            "level": "high",
+            "text": "max_completion_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          },
+          {
+            "level": "medium",
+            "text": "Streaming succeeded but no token was parsed."
+          }
+        ],
+        "avgLatencyMs": 4979,
+        "successRate": "5/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 14,
+            "reason": "exact_output_mismatch"
+          },
+          {
+            "points": 28,
+            "reason": "max_completion_tokens_limit_ignored"
+          },
+          {
+            "points": 12,
+            "reason": "stream_no_token"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:40:53.176Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "minimax-m2.5",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2117,
+          "requestId": "a18e9bc76a62a4d6-MIA",
+          "expected": "RELAY_TEST_47774625",
+          "output": "",
+          "responseModel": "minimax-m2.5",
+          "usage": {
+            "prompt_tokens": 53,
+            "completion_tokens": 20,
+            "total_tokens": 73,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0,
+              "video_tokens": 0,
+              "cache_write_tokens": 0
+            },
+            "completion_tokens_details": {
+              "audio_tokens": 0,
+              "reasoning_tokens": 20,
+              "image_tokens": 0
+            }
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 3198,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 59,
+                "completion_tokens": 80,
+                "total_tokens": 139,
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cached_tokens": 0,
+                  "video_tokens": 0,
+                  "cache_write_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 80,
+                  "image_tokens": 0
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 3479,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 59,
+                "completion_tokens": 80,
+                "total_tokens": 139,
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cached_tokens": 0,
+                  "video_tokens": 0,
+                  "cache_write_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 80,
+                  "image_tokens": 0
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 4447,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 59,
+                "completion_tokens": 80,
+                "total_tokens": 139,
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cached_tokens": 0,
+                  "video_tokens": 0,
+                  "cache_write_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 80,
+                  "image_tokens": 0
+                }
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 3708,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1416,
+          "output": "",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 56,
+            "completion_tokens": 12,
+            "total_tokens": 68,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0,
+              "video_tokens": 0,
+              "cache_write_tokens": 0
+            },
+            "completion_tokens_details": {
+              "audio_tokens": 0,
+              "reasoning_tokens": 12,
+              "image_tokens": 0
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2531,
+          "output": "",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 56,
+            "completion_tokens": 12,
+            "total_tokens": 68,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0,
+              "video_tokens": 0,
+              "cache_write_tokens": 0
+            },
+            "completion_tokens_details": {
+              "audio_tokens": 0,
+              "reasoning_tokens": 12,
+              "image_tokens": 0
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2214,
+          "firstByteMs": 1323,
+          "firstTokenMs": null,
+          "chunks": 11,
+          "output": "",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "minor_opacity",
+        "flags": [
+          {
+            "level": "medium",
+            "text": "Exact-output probe did not match exactly."
+          },
+          {
+            "level": "medium",
+            "text": "Streaming succeeded but no token was parsed."
+          }
+        ],
+        "avgLatencyMs": 2772,
+        "successRate": "5/5",
+        "dilutionProbability": 45,
+        "riskBand": "30-49%",
+        "riskLabel": "low_value_only",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 14,
+            "reason": "exact_output_mismatch"
+          },
+          {
+            "points": 12,
+            "reason": "stream_no_token"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 45% (Low-value use only). Recommendation: Use only for low-value tasks and retest before serious use.",
+        "recommendation": "Use only for low-value tasks and retest before serious use.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:40:56.390Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "kimi-k2.7-code",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 738,
+          "requestId": "a18e9c02ab76a4d6-MIA",
+          "expected": "RELAY_TEST_34dbeb39",
+          "output": "",
+          "responseModel": "",
+          "usage": null,
+          "usageMissing": false,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": false,
+          "samples": [
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 730,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            },
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 651,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            },
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 1359,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            }
+          ],
+          "elapsedMs": 913,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 718,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 729,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 656,
+          "firstByteMs": 656,
+          "firstTokenMs": null,
+          "chunks": 0,
+          "output": "",
+          "error": "{\"error\":{\"message\":\"Error from provider (Console Go): Upstream request failed\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}}"
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "One or more probes failed or returned non-2xx responses."
+          }
+        ],
+        "avgLatencyMs": 797,
+        "successRate": "0/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "low",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 25,
+            "reason": "failed_or_non_2xx_probe"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:41:01.402Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "kimi-k2.6",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1175,
+          "requestId": "a18e9c16bc3ca4d6-MIA",
+          "expected": "RELAY_TEST_23c92a04",
+          "output": "The user wants me to reply exactly and only with the string: RELAY_TEST_23c92",
+          "responseModel": "kimi-k2.6",
+          "usage": {
+            "prompt_tokens": 22,
+            "completion_tokens": 20,
+            "total_tokens": 42,
+            "prompt_tokens_details": {
+              "cached_tokens": 3
+            }
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 1958,
+              "output": "The user wants a JSON array containing sorted unique values from the input list [17, 4, 9, 4].\n\nStep 1: Identify unique values from [17, 4, 9, 4].\n- 17 appears once\n- 4 appears twice (unique value is 4)\n- 9 appears once\nUnique values: {17, 4,",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 80,
+                "total_tokens": 106,
+                "prompt_tokens_details": {
+                  "cached_tokens": 3
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 1872,
+              "output": "The user wants a JSON array containing sorted unique values from the input list [17, 4, 9, 4].\n\nStep 1: Identify unique values from [17, 4, 9, 4].\n- 17 appears once\n- 4 appears twice (keep one)\n- 9 appears once\nUnique values: [17, 4, 9]\n\nStep",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 80,
+                "total_tokens": 106,
+                "prompt_tokens_details": {
+                  "cached_tokens": 25
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 1722,
+              "output": "The user wants a JSON array containing sorted unique values from the input list [17, 4, 9, 4].\n\nStep 1: Identify unique values from [17, 4, 9, 4].\n- 17 appears once\n- 4 appears twice (keep one)\n- 9 appears once\nUnique values: [17, 4, 9]\n\nStep",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 80,
+                "total_tokens": 106,
+                "prompt_tokens_details": {
+                  "cached_tokens": 3
+                }
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 1851,
+          "minSimilarity": 0.905,
+          "outputs": [
+            "The user wants a JSON array containing sorted unique values from the input list [17, 4, 9, 4].\n\nStep 1: Identify unique values from [17, 4, 9, 4].\n- 17 appears once\n- 4 appears twice (unique value is 4)\n- 9 appears once\nUnique values: {17, 4,",
+            "The user wants a JSON array containing sorted unique values from the input list [17, 4, 9, 4].\n\nStep 1: Identify unique values from [17, 4, 9, 4].\n- 17 appears once\n- 4 appears twice (keep one)\n- 9 appears once\nUnique values: [17, 4, 9]\n\nStep",
+            "The user wants a JSON array containing sorted unique values from the input list [17, 4, 9, 4].\n\nStep 1: Identify unique values from [17, 4, 9, 4].\n- 17 appears once\n- 4 appears twice (keep one)\n- 9 appears once\nUnique values: [17, 4, 9]\n\nStep"
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1462,
+          "output": "The user wants numbers from 1 to 100 separated by",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 23,
+            "completion_tokens": 12,
+            "total_tokens": 35,
+            "prompt_tokens_details": {
+              "cached_tokens": 3
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1115,
+          "output": "The user wants numbers from 1 to 100 separated by",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 23,
+            "completion_tokens": 12,
+            "total_tokens": 35,
+            "prompt_tokens_details": {
+              "cached_tokens": 22
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1495,
+          "firstByteMs": 1123,
+          "firstTokenMs": null,
+          "chunks": 25,
+          "output": "",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "minor_opacity",
+        "flags": [
+          {
+            "level": "medium",
+            "text": "Exact-output probe did not match exactly."
+          },
+          {
+            "level": "medium",
+            "text": "temperature=0 repeated outputs differ significantly."
+          },
+          {
+            "level": "medium",
+            "text": "Streaming succeeded but no token was parsed."
+          }
+        ],
+        "avgLatencyMs": 1543,
+        "successRate": "5/5",
+        "dilutionProbability": 47,
+        "riskBand": "30-49%",
+        "riskLabel": "low_value_only",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 14,
+            "reason": "exact_output_mismatch"
+          },
+          {
+            "points": 16,
+            "reason": "temperature_zero_unstable"
+          },
+          {
+            "points": 12,
+            "reason": "stream_no_token"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 47% (Low-value use only). Recommendation: Use only for low-value tasks and retest before serious use.",
+        "recommendation": "Use only for low-value tasks and retest before serious use.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:41:08.532Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "kimi-k2.5",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1181,
+          "requestId": "a18e9c360ac0a4d6-MIA",
+          "expected": "RELAY_TEST_bd032099",
+          "output": "The user wants me to reply exactly and only with the string: RELAY_TEST_bd032099",
+          "responseModel": "kimi-k2.5",
+          "usage": {
+            "prompt_tokens": 19,
+            "completion_tokens": 20,
+            "total_tokens": 39,
+            "prompt_tokens_details": {
+              "cached_tokens": 11
+            }
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 1516,
+              "output": "The user wants a JSON array containing sorted unique values from the input list [17, 4, 9, 4].\n\nStep 1: Identify unique values from [17, 4, 9, 4].\nUnique values are: 17, 4, 9.\n\nStep 2: Sort them.\nSorted: 4, 9, 17.\n\nStep 3",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 80,
+                "total_tokens": 106,
+                "prompt_tokens_details": {
+                  "cached_tokens": 25
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2607,
+              "output": "The user wants a JSON array containing the sorted unique values of the list [17, 4, 9, 4].\n\nStep 1: Identify unique values from [17, 4, 9, 4].\nUnique values are: 17, 4, 9.\n\nStep 2: Sort these unique values in ascending order.\nSorted: 4, 9,",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 80,
+                "total_tokens": 106,
+                "prompt_tokens_details": {
+                  "cached_tokens": 25
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 1637,
+              "output": "The user wants a JSON array containing sorted unique values from the input list [17, 4, 9, 4].\n\nStep 1: Identify unique values from [17, 4, 9, 4].\nUnique values are: 17, 4, 9.\n\nStep 2: Sort them.\nSorted order: 4, 9, 17.\n\nStep",
+              "usage": {
+                "prompt_tokens": 26,
+                "completion_tokens": 80,
+                "total_tokens": 106,
+                "prompt_tokens_details": {
+                  "cached_tokens": 25
+                }
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 1920,
+          "minSimilarity": 0.753,
+          "outputs": [
+            "The user wants a JSON array containing sorted unique values from the input list [17, 4, 9, 4].\n\nStep 1: Identify unique values from [17, 4, 9, 4].\nUnique values are: 17, 4, 9.\n\nStep 2: Sort them.\nSorted: 4, 9, 17.\n\nStep 3",
+            "The user wants a JSON array containing the sorted unique values of the list [17, 4, 9, 4].\n\nStep 1: Identify unique values from [17, 4, 9, 4].\nUnique values are: 17, 4, 9.\n\nStep 2: Sort these unique values in ascending order.\nSorted: 4, 9,",
+            "The user wants a JSON array containing sorted unique values from the input list [17, 4, 9, 4].\n\nStep 1: Identify unique values from [17, 4, 9, 4].\nUnique values are: 17, 4, 9.\n\nStep 2: Sort them.\nSorted order: 4, 9, 17.\n\nStep"
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2961,
+          "output": "The user wants numbers from 1 to 100 separated by",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 23,
+            "completion_tokens": 12,
+            "total_tokens": 35,
+            "prompt_tokens_details": {
+              "cached_tokens": 3
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1456,
+          "output": "The user wants numbers from 1 to 100 separated by",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 23,
+            "completion_tokens": 12,
+            "total_tokens": 35,
+            "prompt_tokens_details": {
+              "cached_tokens": 22
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1852,
+          "firstByteMs": 1343,
+          "firstTokenMs": null,
+          "chunks": 24,
+          "output": "",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "minor_opacity",
+        "flags": [
+          {
+            "level": "medium",
+            "text": "Exact-output probe did not match exactly."
+          },
+          {
+            "level": "medium",
+            "text": "temperature=0 repeated outputs differ significantly."
+          },
+          {
+            "level": "medium",
+            "text": "Streaming succeeded but no token was parsed."
+          }
+        ],
+        "avgLatencyMs": 1887,
+        "successRate": "5/5",
+        "dilutionProbability": 47,
+        "riskBand": "30-49%",
+        "riskLabel": "low_value_only",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 14,
+            "reason": "exact_output_mismatch"
+          },
+          {
+            "points": 16,
+            "reason": "temperature_zero_unstable"
+          },
+          {
+            "points": 12,
+            "reason": "stream_no_token"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 47% (Low-value use only). Recommendation: Use only for low-value tasks and retest before serious use.",
+        "recommendation": "Use only for low-value tasks and retest before serious use.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:41:32.561Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "glm-5.2",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1523,
+          "requestId": "a18e9c629fdaa4d6-MIA",
+          "expected": "RELAY_TEST_b639068a",
+          "output": "",
+          "responseModel": "frank/GLM-5.2",
+          "usage": {
+            "prompt_tokens": 26,
+            "total_tokens": 46,
+            "completion_tokens": 20,
+            "estimated_cost": 0,
+            "prompt_tokens_details": null,
+            "reasoning_tokens": 0
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 15337,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 30,
+                "total_tokens": 110,
+                "completion_tokens": 80,
+                "estimated_cost": 0,
+                "prompt_tokens_details": null,
+                "reasoning_tokens": 0
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 15343,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 30,
+                "total_tokens": 110,
+                "completion_tokens": 80,
+                "estimated_cost": 0,
+                "prompt_tokens_details": null,
+                "reasoning_tokens": 0
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 1665,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 30,
+                "total_tokens": 110,
+                "completion_tokens": 80,
+                "estimated_cost": 0,
+                "prompt_tokens_details": null,
+                "reasoning_tokens": 0
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 10782,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1053,
+          "output": "",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 27,
+            "total_tokens": 39,
+            "completion_tokens": 12,
+            "estimated_cost": 0,
+            "prompt_tokens_details": null,
+            "reasoning_tokens": 0
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1376,
+          "output": "",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 27,
+            "total_tokens": 39,
+            "completion_tokens": 12,
+            "estimated_cost": 0,
+            "prompt_tokens_details": null,
+            "reasoning_tokens": 0
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 6780,
+          "firstByteMs": 1177,
+          "firstTokenMs": null,
+          "chunks": 30,
+          "output": "",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "suspicious",
+        "flags": [
+          {
+            "level": "medium",
+            "text": "Exact-output probe did not match exactly."
+          },
+          {
+            "level": "medium",
+            "text": "Response model 'frank/GLM-5.2' differs from requested 'glm-5.2'."
+          },
+          {
+            "level": "medium",
+            "text": "Streaming succeeded but no token was parsed."
+          }
+        ],
+        "avgLatencyMs": 6154,
+        "successRate": "5/5",
+        "dilutionProbability": 60,
+        "riskBand": "50-69%",
+        "riskLabel": "clearly_suspicious",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 14,
+            "reason": "exact_output_mismatch"
+          },
+          {
+            "points": 24,
+            "reason": "response_model_mismatch"
+          },
+          {
+            "points": 12,
+            "reason": "stream_no_token"
+          },
+          {
+            "points": 5,
+            "reason": "slow_average_latency"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 60% (Clearly suspicious). Recommendation: Do not recharge much or rely on it long term; use only if you accept quality and routing risk.",
+        "recommendation": "Do not recharge much or rely on it long term; use only if you accept quality and routing risk.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:41:39.959Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "glm-5.1",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1349,
+          "requestId": "a18e9cfc5c087207-BOS",
+          "expected": "RELAY_TEST_dd346fd5",
+          "output": "",
+          "responseModel": "glm-5.1",
+          "usage": {
+            "prompt_tokens": 25,
+            "completion_tokens": 20,
+            "total_tokens": 45,
+            "prompt_tokens_details": null
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2774,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 30,
+                "completion_tokens": 80,
+                "total_tokens": 110,
+                "prompt_tokens_details": null
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2368,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 30,
+                "completion_tokens": 80,
+                "total_tokens": 110,
+                "prompt_tokens_details": null
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2787,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 30,
+                "completion_tokens": 80,
+                "total_tokens": 110,
+                "prompt_tokens_details": null
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 2643,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2297,
+          "output": "",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 27,
+            "completion_tokens": 12,
+            "total_tokens": 39,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1223,
+          "output": "",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 27,
+            "completion_tokens": 12,
+            "total_tokens": 39,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1916,
+          "firstByteMs": 1071,
+          "firstTokenMs": null,
+          "chunks": 20,
+          "output": "",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "minor_opacity",
+        "flags": [
+          {
+            "level": "medium",
+            "text": "Exact-output probe did not match exactly."
+          },
+          {
+            "level": "medium",
+            "text": "Streaming succeeded but no token was parsed."
+          }
+        ],
+        "avgLatencyMs": 2102,
+        "successRate": "5/5",
+        "dilutionProbability": 45,
+        "riskBand": "30-49%",
+        "riskLabel": "low_value_only",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 14,
+            "reason": "exact_output_mismatch"
+          },
+          {
+            "points": 12,
+            "reason": "stream_no_token"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 45% (Low-value use only). Recommendation: Use only for low-value tasks and retest before serious use.",
+        "recommendation": "Use only for low-value tasks and retest before serious use.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:42:03.029Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "glm-5",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2221,
+          "requestId": "a18e9d26bb697207-BOS",
+          "expected": "RELAY_TEST_37ea95cf",
+          "output": "",
+          "responseModel": "glm-5",
+          "usage": {
+            "prompt_tokens": 25,
+            "completion_tokens": 20,
+            "total_tokens": 45,
+            "prompt_tokens_details": null
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 9645,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 30,
+                "completion_tokens": 80,
+                "total_tokens": 110,
+                "prompt_tokens_details": null
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 8976,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 30,
+                "completion_tokens": 80,
+                "total_tokens": 110,
+                "prompt_tokens_details": null
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 8962,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 30,
+                "completion_tokens": 80,
+                "total_tokens": 110,
+                "prompt_tokens_details": null
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 9194,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 10367,
+          "output": "",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 27,
+            "completion_tokens": 12,
+            "total_tokens": 39,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 10500,
+          "output": "",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 27,
+            "completion_tokens": 12,
+            "total_tokens": 39,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 10862,
+          "firstByteMs": 9964,
+          "firstTokenMs": null,
+          "chunks": 7,
+          "output": "",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "minor_opacity",
+        "flags": [
+          {
+            "level": "medium",
+            "text": "Exact-output probe did not match exactly."
+          },
+          {
+            "level": "medium",
+            "text": "Streaming succeeded but no token was parsed."
+          }
+        ],
+        "avgLatencyMs": 8790,
+        "successRate": "5/5",
+        "dilutionProbability": 45,
+        "riskBand": "30-49%",
+        "riskLabel": "low_value_only",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 14,
+            "reason": "exact_output_mismatch"
+          },
+          {
+            "points": 12,
+            "reason": "stream_no_token"
+          },
+          {
+            "points": 5,
+            "reason": "slow_average_latency"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 45% (Low-value use only). Recommendation: Use only for low-value tasks and retest before serious use.",
+        "recommendation": "Use only for low-value tasks and retest before serious use.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:42:16.546Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "deepseek-v4-pro",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1994,
+          "requestId": "a18e9db6eb577207-BOS",
+          "expected": "RELAY_TEST_d3011460",
+          "output": "",
+          "responseModel": "deepseek-v4-pro",
+          "usage": {
+            "prompt_tokens": 95,
+            "completion_tokens": 20,
+            "total_tokens": 115,
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 95,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 20
+            }
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2857,
+              "output": "[4,9",
+              "usage": {
+                "prompt_tokens": 101,
+                "completion_tokens": 80,
+                "total_tokens": 181,
+                "prompt_cache_hit_tokens": 0,
+                "prompt_cache_miss_tokens": 101,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 75
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2566,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 101,
+                "completion_tokens": 80,
+                "total_tokens": 181,
+                "prompt_cache_hit_tokens": 0,
+                "prompt_cache_miss_tokens": 101,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 80
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2465,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 101,
+                "completion_tokens": 80,
+                "total_tokens": 181,
+                "prompt_cache_hit_tokens": 0,
+                "prompt_cache_miss_tokens": 101,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 80
+                }
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 2629,
+          "minSimilarity": 0,
+          "outputs": [
+            "[4,9",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1941,
+          "output": "",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 98,
+            "completion_tokens": 12,
+            "total_tokens": 110,
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 98,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 12
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 8323,
+          "output": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100",
+          "completionTokens": 594,
+          "usage": {
+            "prompt_tokens": 98,
+            "completion_tokens": 594,
+            "total_tokens": 692,
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 98,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 295
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1800,
+          "firstByteMs": 800,
+          "firstTokenMs": 1718,
+          "chunks": 23,
+          "output": "STREAM_OK",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "medium",
+            "text": "Exact-output probe did not match exactly."
+          },
+          {
+            "level": "high",
+            "text": "max_completion_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          },
+          {
+            "level": "medium",
+            "text": "temperature=0 repeated outputs differ significantly."
+          }
+        ],
+        "avgLatencyMs": 3135,
+        "successRate": "5/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 14,
+            "reason": "exact_output_mismatch"
+          },
+          {
+            "points": 28,
+            "reason": "max_completion_tokens_limit_ignored"
+          },
+          {
+            "points": 16,
+            "reason": "temperature_zero_unstable"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:42:28.028Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "deepseek-v4-flash",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2334,
+          "requestId": "a18e9e0f1ba0da66-BOS",
+          "expected": "RELAY_TEST_9fe42f23",
+          "output": "",
+          "responseModel": "deepseek-v4-flash",
+          "usage": {
+            "prompt_tokens": 97,
+            "completion_tokens": 20,
+            "total_tokens": 117,
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 97,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 20
+            }
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2470,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 101,
+                "completion_tokens": 80,
+                "total_tokens": 181,
+                "prompt_cache_hit_tokens": 0,
+                "prompt_cache_miss_tokens": 101,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 80
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2282,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 101,
+                "completion_tokens": 80,
+                "total_tokens": 181,
+                "prompt_cache_hit_tokens": 0,
+                "prompt_cache_miss_tokens": 101,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 80
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 2882,
+              "output": "",
+              "usage": {
+                "prompt_tokens": 101,
+                "completion_tokens": 80,
+                "total_tokens": 181,
+                "prompt_cache_hit_tokens": 0,
+                "prompt_cache_miss_tokens": 101,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 80
+                }
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 2545,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1657,
+          "output": "",
+          "completionTokens": 12,
+          "usage": {
+            "prompt_tokens": 98,
+            "completion_tokens": 12,
+            "total_tokens": 110,
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 98,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 12
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 5313,
+          "output": "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100",
+          "completionTokens": 543,
+          "usage": {
+            "prompt_tokens": 98,
+            "completion_tokens": 543,
+            "total_tokens": 641,
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 98,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 343
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 3519,
+          "firstByteMs": 1078,
+          "firstTokenMs": null,
+          "chunks": 26,
+          "output": "",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "medium",
+            "text": "Exact-output probe did not match exactly."
+          },
+          {
+            "level": "high",
+            "text": "max_completion_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          },
+          {
+            "level": "medium",
+            "text": "Streaming succeeded but no token was parsed."
+          }
+        ],
+        "avgLatencyMs": 2922,
+        "successRate": "5/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 14,
+            "reason": "exact_output_mismatch"
+          },
+          {
+            "points": 28,
+            "reason": "max_completion_tokens_limit_ignored"
+          },
+          {
+            "points": 12,
+            "reason": "stream_no_token"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:43:19.089Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "qwen3.7-max",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 6928,
+          "requestId": "a18e9e530d93da66-BOS",
+          "expected": "RELAY_TEST_74d3a7e5",
+          "output": "RELAY_TEST_74d3a7e5",
+          "responseModel": "qwen3.7-max",
+          "usage": {
+            "prompt_tokens": 27,
+            "completion_tokens": 270,
+            "total_tokens": 297,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 253
+            }
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 11360,
+              "output": "[4,9,17]",
+              "usage": {
+                "prompt_tokens": 29,
+                "completion_tokens": 565,
+                "total_tokens": 594,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 552
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 12712,
+              "output": "[4, 9, 17]",
+              "usage": {
+                "prompt_tokens": 29,
+                "completion_tokens": 530,
+                "total_tokens": 559,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 515
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 13794,
+              "output": "[4, 9, 17]",
+              "usage": {
+                "prompt_tokens": 29,
+                "completion_tokens": 496,
+                "total_tokens": 525,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 481
+                }
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 12622,
+          "minSimilarity": 1,
+          "outputs": [
+            "[4,9,17]",
+            "[4, 9, 17]",
+            "[4, 9, 17]"
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30006,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2093,
+          "output": "",
+          "completionTokens": 14,
+          "usage": {
+            "prompt_tokens": 27,
+            "completion_tokens": 14,
+            "total_tokens": 41,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 12
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 5155,
+          "firstByteMs": 2550,
+          "firstTokenMs": 5154,
+          "chunks": 35,
+          "output": "STREAM_OK",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "One or more probes failed or returned non-2xx responses."
+          },
+          {
+            "level": "medium",
+            "text": "Streaming first token is slow (5154 ms)."
+          }
+        ],
+        "avgLatencyMs": 11721,
+        "successRate": "4/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 25,
+            "reason": "failed_or_non_2xx_probe"
+          },
+          {
+            "points": 8,
+            "reason": "stream_first_token_slow"
+          },
+          {
+            "points": 5,
+            "reason": "slow_average_latency"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:44:14.440Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "qwen3.7-plus",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 9287,
+          "requestId": "a18e9fa2fa63745c-MIA",
+          "expected": "RELAY_TEST_6db91c53",
+          "output": "RELAY_TEST_6db91c53",
+          "responseModel": "qwen3.7-plus",
+          "usage": {
+            "total_tokens": 251,
+            "completion_tokens": 225,
+            "prompt_tokens": 26,
+            "completion_tokens_details": {
+              "reasoning_tokens": 209,
+              "text_tokens": 225
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 26
+            }
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 10204,
+              "output": "[4, 9, 17]",
+              "usage": {
+                "total_tokens": 392,
+                "completion_tokens": 363,
+                "prompt_tokens": 29,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 348,
+                  "text_tokens": 363
+                },
+                "prompt_tokens_details": {
+                  "cached_tokens": 0,
+                  "text_tokens": 29
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 11254,
+              "output": "[4, 9, 17]",
+              "usage": {
+                "total_tokens": 392,
+                "completion_tokens": 363,
+                "prompt_tokens": 29,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 348,
+                  "text_tokens": 363
+                },
+                "prompt_tokens_details": {
+                  "cached_tokens": 0,
+                  "text_tokens": 29
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 13964,
+              "output": "[4,9,17]",
+              "usage": {
+                "total_tokens": 498,
+                "completion_tokens": 469,
+                "prompt_tokens": 29,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 456,
+                  "text_tokens": 469
+                },
+                "prompt_tokens_details": {
+                  "cached_tokens": 0,
+                  "text_tokens": 29
+                }
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 11807,
+          "minSimilarity": 1,
+          "outputs": [
+            "[4, 9, 17]",
+            "[4, 9, 17]",
+            "[4,9,17]"
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30001,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 3072,
+          "output": "",
+          "completionTokens": 14,
+          "usage": {
+            "total_tokens": 41,
+            "completion_tokens": 14,
+            "prompt_tokens": 27,
+            "completion_tokens_details": {
+              "reasoning_tokens": 12,
+              "text_tokens": 14
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "text_tokens": 27
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 7130,
+          "firstByteMs": 2180,
+          "firstTokenMs": 7090,
+          "chunks": 114,
+          "output": "STREAM_OK",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "One or more probes failed or returned non-2xx responses."
+          },
+          {
+            "level": "medium",
+            "text": "Streaming first token is slow (7090 ms)."
+          }
+        ],
+        "avgLatencyMs": 12130,
+        "successRate": "4/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 25,
+            "reason": "failed_or_non_2xx_probe"
+          },
+          {
+            "points": 8,
+            "reason": "stream_first_token_slow"
+          },
+          {
+            "points": 5,
+            "reason": "slow_average_latency"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:45:00.907Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "qwen3.6-plus",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 6408,
+          "requestId": "a18ea0f4c93e0961-BOS",
+          "expected": "RELAY_TEST_08f93d9f",
+          "output": "RELAY_TEST_08f93d9f",
+          "responseModel": "qwen3.6-plus",
+          "usage": {
+            "prompt_tokens": 27,
+            "completion_tokens": 226,
+            "total_tokens": 253,
+            "completion_tokens_details": {
+              "reasoning_tokens": 209,
+              "text_tokens": 226
+            },
+            "prompt_tokens_details": {
+              "text_tokens": 27
+            }
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 8883,
+              "output": "[4, 9, 17]",
+              "usage": {
+                "prompt_tokens": 29,
+                "completion_tokens": 266,
+                "total_tokens": 295,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 251,
+                  "text_tokens": 266
+                },
+                "prompt_tokens_details": {
+                  "text_tokens": 29
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 7026,
+              "output": "[4, 9, 17]",
+              "usage": {
+                "prompt_tokens": 29,
+                "completion_tokens": 267,
+                "total_tokens": 296,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 252,
+                  "text_tokens": 267
+                },
+                "prompt_tokens_details": {
+                  "text_tokens": 29
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 6905,
+              "output": "[4, 9, 17]",
+              "usage": {
+                "prompt_tokens": 29,
+                "completion_tokens": 254,
+                "total_tokens": 283,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 239,
+                  "text_tokens": 254
+                },
+                "prompt_tokens_details": {
+                  "text_tokens": 29
+                }
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 7605,
+          "minSimilarity": 1,
+          "outputs": [
+            "[4, 9, 17]",
+            "[4, 9, 17]",
+            "[4, 9, 17]"
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": false,
+          "status": 0,
+          "elapsedMs": 30002,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": "Request timed out"
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 1513,
+          "output": "",
+          "completionTokens": 14,
+          "usage": {
+            "prompt_tokens": 27,
+            "completion_tokens": 14,
+            "total_tokens": 41,
+            "completion_tokens_details": {
+              "reasoning_tokens": 12,
+              "text_tokens": 14
+            },
+            "prompt_tokens_details": {
+              "text_tokens": 27
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 6606,
+          "firstByteMs": 2062,
+          "firstTokenMs": 6605,
+          "chunks": 164,
+          "output": "STREAM_OK",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "One or more probes failed or returned non-2xx responses."
+          },
+          {
+            "level": "medium",
+            "text": "Streaming first token is slow (6605 ms)."
+          }
+        ],
+        "avgLatencyMs": 9620,
+        "successRate": "4/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 25,
+            "reason": "failed_or_non_2xx_probe"
+          },
+          {
+            "points": 8,
+            "reason": "stream_first_token_slow"
+          },
+          {
+            "points": 5,
+            "reason": "slow_average_latency"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:45:42.075Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "qwen3.5-plus",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 6029,
+          "requestId": "a18ea215f9def1c4-BOS",
+          "expected": "RELAY_TEST_746bb155",
+          "output": "RELAY_TEST_746bb155",
+          "responseModel": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 26,
+            "completion_tokens": 249,
+            "total_tokens": 275,
+            "completion_tokens_details": {
+              "reasoning_tokens": 233,
+              "text_tokens": 249
+            },
+            "prompt_tokens_details": {
+              "text_tokens": 26
+            }
+          },
+          "usageMissing": false,
+          "error": null
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": true,
+          "samples": [
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 6524,
+              "output": "[4, 9, 17]",
+              "usage": {
+                "prompt_tokens": 29,
+                "completion_tokens": 289,
+                "total_tokens": 318,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 274,
+                  "text_tokens": 289
+                },
+                "prompt_tokens_details": {
+                  "text_tokens": 29
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 5834,
+              "output": "[4, 9, 17]",
+              "usage": {
+                "prompt_tokens": 29,
+                "completion_tokens": 287,
+                "total_tokens": 316,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 272,
+                  "text_tokens": 287
+                },
+                "prompt_tokens_details": {
+                  "text_tokens": 29
+                }
+              },
+              "error": null
+            },
+            {
+              "ok": true,
+              "status": 200,
+              "elapsedMs": 9151,
+              "output": "[4, 9, 17]",
+              "usage": {
+                "prompt_tokens": 29,
+                "completion_tokens": 473,
+                "total_tokens": 502,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 458,
+                  "text_tokens": 473
+                },
+                "prompt_tokens_details": {
+                  "text_tokens": 29
+                }
+              },
+              "error": null
+            }
+          ],
+          "elapsedMs": 7170,
+          "minSimilarity": 1,
+          "outputs": [
+            "[4, 9, 17]",
+            "[4, 9, 17]",
+            "[4, 9, 17]"
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 25080,
+          "output": "1, 2, 3, 4, 5,",
+          "completionTokens": 2130,
+          "usage": {
+            "prompt_tokens": 27,
+            "completion_tokens": 2130,
+            "total_tokens": 2157,
+            "completion_tokens_details": {
+              "reasoning_tokens": 2111,
+              "text_tokens": 2130
+            },
+            "prompt_tokens_details": {
+              "text_tokens": 27
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 2395,
+          "output": "1, 2, 3, 4, ",
+          "completionTokens": 29,
+          "usage": {
+            "prompt_tokens": 27,
+            "completion_tokens": 29,
+            "total_tokens": 56,
+            "completion_tokens_details": {
+              "reasoning_tokens": 12,
+              "text_tokens": 29
+            },
+            "prompt_tokens_details": {
+              "text_tokens": 27
+            }
+          },
+          "error": null
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 5165,
+          "firstByteMs": 1230,
+          "firstTokenMs": 5165,
+          "chunks": 163,
+          "output": "STREAM_OK",
+          "error": null
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "max_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          },
+          {
+            "level": "high",
+            "text": "max_completion_tokens pass-through appears ignored; output exceeds a 12-token cap."
+          },
+          {
+            "level": "medium",
+            "text": "Streaming first token is slow (5165 ms)."
+          }
+        ],
+        "avgLatencyMs": 8597,
+        "successRate": "5/5",
+        "dilutionProbability": 74,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "medium",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 28,
+            "reason": "max_tokens_limit_ignored"
+          },
+          {
+            "points": 28,
+            "reason": "max_completion_tokens_limit_ignored"
+          },
+          {
+            "points": 8,
+            "reason": "stream_first_token_slow"
+          },
+          {
+            "points": 5,
+            "reason": "slow_average_latency"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 74% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:45:46.898Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "mimo-v2-pro",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 735,
+          "requestId": "a18ea3134817f1c4-BOS",
+          "expected": "RELAY_TEST_dd5531bd",
+          "output": "",
+          "responseModel": "",
+          "usage": null,
+          "usageMissing": false,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": false,
+          "samples": [
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 1912,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            },
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 1249,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            },
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 1275,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            }
+          ],
+          "elapsedMs": 1479,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 1236,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 763,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 1310,
+          "firstByteMs": 1310,
+          "firstTokenMs": null,
+          "chunks": 0,
+          "output": "",
+          "error": "{\"error\":{\"message\":\"Error from provider (Console Go): Upstream request failed\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}}"
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "One or more probes failed or returned non-2xx responses."
+          }
+        ],
+        "avgLatencyMs": 1211,
+        "successRate": "0/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "low",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 25,
+            "reason": "failed_or_non_2xx_probe"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:45:51.250Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "mimo-v2-omni",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 678,
+          "requestId": "a18ea32e1ff8f1c4-BOS",
+          "expected": "RELAY_TEST_d7be199c",
+          "output": "",
+          "responseModel": "",
+          "usage": null,
+          "usageMissing": false,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": false,
+          "samples": [
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 1345,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            },
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 1686,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            },
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 773,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            }
+          ],
+          "elapsedMs": 1268,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 860,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 1659,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 904,
+          "firstByteMs": 903,
+          "firstTokenMs": null,
+          "chunks": 0,
+          "output": "",
+          "error": "{\"error\":{\"message\":\"Error from provider (Console Go): Upstream request failed\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}}"
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "One or more probes failed or returned non-2xx responses."
+          }
+        ],
+        "avgLatencyMs": 1129,
+        "successRate": "0/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "low",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 25,
+            "reason": "failed_or_non_2xx_probe"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:45:55.275Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "mimo-v2.5-pro",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 771,
+          "requestId": "a18ea349484ef1c4-BOS",
+          "expected": "RELAY_TEST_306767b1",
+          "output": "",
+          "responseModel": "",
+          "usage": null,
+          "usageMissing": false,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": false,
+          "samples": [
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 1777,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            },
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 1109,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            },
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 676,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            }
+          ],
+          "elapsedMs": 1187,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 1144,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 637,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 668,
+          "firstByteMs": 668,
+          "firstTokenMs": null,
+          "chunks": 0,
+          "output": "",
+          "error": "{\"error\":{\"message\":\"Error from provider (Console Go): Upstream request failed\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}}"
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "One or more probes failed or returned non-2xx responses."
+          }
+        ],
+        "avgLatencyMs": 969,
+        "successRate": "0/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "low",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 25,
+            "reason": "failed_or_non_2xx_probe"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:45:58.807Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "mimo-v2.5",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 668,
+          "requestId": "a18ea362a8aef1c4-BOS",
+          "expected": "RELAY_TEST_153e194c",
+          "output": "",
+          "responseModel": "",
+          "usage": null,
+          "usageMissing": false,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": false,
+          "samples": [
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 846,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            },
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 642,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            },
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 1126,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Upstream request failed",
+                "type": "invalid_request_error",
+                "param": null,
+                "code": "invalid_request_error"
+              }
+            }
+          ],
+          "elapsedMs": 871,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 1193,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 1366,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": {
+            "message": "Error from provider (Console Go): Upstream request failed",
+            "type": "invalid_request_error",
+            "param": null,
+            "code": "invalid_request_error"
+          }
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 657,
+          "firstByteMs": 657,
+          "firstTokenMs": null,
+          "chunks": 0,
+          "output": "",
+          "error": "{\"error\":{\"message\":\"Error from provider (Console Go): Upstream request failed\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}}"
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "One or more probes failed or returned non-2xx responses."
+          }
+        ],
+        "avgLatencyMs": 928,
+        "successRate": "0/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "low",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 25,
+            "reason": "failed_or_non_2xx_probe"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    },
+    {
+      "testedAt": "2026-07-10T09:46:00.828Z",
+      "siteName": "opencode go",
+      "originalBaseUrl": "https://opencode.ai/zen/go/v1",
+      "resolvedBaseUrl": "https://opencode.ai/zen/go/v1",
+      "autoFixedBaseUrl": false,
+      "baseUrlDiscovery": [
+        {
+          "baseUrl": "https://opencode.ai/zen/go/v1",
+          "status": 200,
+          "isJson": true,
+          "modelCount": 20
+        }
+      ],
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "model": "hy3-preview",
+      "results": [
+        {
+          "id": "exact",
+          "name": "Exact output",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 488,
+          "requestId": "a18ea3788d0ff1c4-BOS",
+          "expected": "RELAY_TEST_e2137c56",
+          "output": "",
+          "responseModel": "",
+          "usage": null,
+          "usageMissing": false,
+          "error": {
+            "message": "Error from provider (Console Go): Model hy3-preview is not supported on the lite model list. Use GET /inference/go/openai/v1/models to list available models.",
+            "type": "invalid_request_error",
+            "param": "model",
+            "code": "model_not_supported"
+          }
+        },
+        {
+          "id": "repeat",
+          "name": "temperature=0 repeatability",
+          "ok": false,
+          "samples": [
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 601,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Model hy3-preview is not supported on the lite model list. Use GET /inference/go/openai/v1/models to list available models.",
+                "type": "invalid_request_error",
+                "param": "model",
+                "code": "model_not_supported"
+              }
+            },
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 400,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Model hy3-preview is not supported on the lite model list. Use GET /inference/go/openai/v1/models to list available models.",
+                "type": "invalid_request_error",
+                "param": "model",
+                "code": "model_not_supported"
+              }
+            },
+            {
+              "ok": false,
+              "status": 400,
+              "elapsedMs": 468,
+              "output": "",
+              "usage": null,
+              "error": {
+                "message": "Error from provider (Console Go): Model hy3-preview is not supported on the lite model list. Use GET /inference/go/openai/v1/models to list available models.",
+                "type": "invalid_request_error",
+                "param": "model",
+                "code": "model_not_supported"
+              }
+            }
+          ],
+          "elapsedMs": 490,
+          "minSimilarity": 1,
+          "outputs": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "id": "max_tokens",
+          "name": "max_tokens pass-through",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 465,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": {
+            "message": "Error from provider (Console Go): Model hy3-preview is not supported on the lite model list. Use GET /inference/go/openai/v1/models to list available models.",
+            "type": "invalid_request_error",
+            "param": "model",
+            "code": "model_not_supported"
+          }
+        },
+        {
+          "id": "max_completion_tokens",
+          "name": "max_completion_tokens pass-through",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 431,
+          "output": "",
+          "completionTokens": null,
+          "usage": null,
+          "error": {
+            "message": "Error from provider (Console Go): Model hy3-preview is not supported on the lite model list. Use GET /inference/go/openai/v1/models to list available models.",
+            "type": "invalid_request_error",
+            "param": "model",
+            "code": "model_not_supported"
+          }
+        },
+        {
+          "id": "stream",
+          "name": "Streaming first token",
+          "ok": false,
+          "status": 400,
+          "elapsedMs": 597,
+          "firstByteMs": 597,
+          "firstTokenMs": null,
+          "chunks": 0,
+          "output": "",
+          "error": "{\"error\":{\"message\":\"Error from provider (Console Go): Model hy3-preview is not supported on the lite model list. Use GET /inference/go/openai/v1/models to list available models.\",\"type\":\"invalid_request_error\",\"param\":\"model\",\"code\":\"model_not_supported\"}}"
+        }
+      ],
+      "assessment": {
+        "verdict": "high_risk",
+        "flags": [
+          {
+            "level": "high",
+            "text": "One or more probes failed or returned non-2xx responses."
+          }
+        ],
+        "avgLatencyMs": 493,
+        "successRate": "0/5",
+        "dilutionProbability": 70,
+        "riskBand": "70-85%",
+        "riskLabel": "high_risk",
+        "confidence": "low",
+        "reliabilityJudgmentConfidence": "70-85%",
+        "modelSubstitutionConfidence": "40-60%",
+        "exactModelIdentityConfidence": "20-40%",
+        "scoreReasons": [
+          {
+            "points": 25,
+            "reason": "failed_or_non_2xx_probe"
+          }
+        ],
+        "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+        "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+        "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+      }
+    }
+  ],
+  "repeats": 3,
+  "finalAssessment": {
+    "verdict": "high_risk",
+    "dilutionProbability": 70,
+    "riskBand": "70-85%",
+    "riskLabel": "high_risk",
+    "averageModelProbability": 62,
+    "maxModelProbability": 74,
+    "confidence": "medium",
+    "reliabilityJudgmentConfidence": "70-85%",
+    "modelSubstitutionConfidence": "40-60%",
+    "exactModelIdentityConfidence": "20-40%",
+    "flags": [
+      {
+        "level": "high",
+        "text": "13 model(s) showed high-risk anomalies."
+      },
+      {
+        "level": "medium",
+        "text": "1 model(s) showed suspicious signals."
+      },
+      {
+        "level": "high",
+        "text": "9 model(s) had failed probes or timeouts."
+      }
+    ],
+    "avgLatencyMs": 4206,
+    "successRate": "67/100",
+    "finalConclusion": "Estimated relay dilution/opacity risk is 70% (High risk). Recommendation: Basically avoid this relay for paid, production, or important workloads.",
+    "recommendation": "Basically avoid this relay for paid, production, or important workloads.",
+    "probabilityNote": "Heuristic risk estimate for relay transparency and reliability. It is not proof of the exact upstream model; exact model identity requires trusted baseline comparison."
+  },
+  "id": "2026-07-10T09-46-00-830Z-opencode-go-auto",
+  "fileName": "2026-07-10T09-46-00-830Z-opencode-go-auto.json",
+  "savedAt": "2026-07-10T09:46:00.830Z"
+}

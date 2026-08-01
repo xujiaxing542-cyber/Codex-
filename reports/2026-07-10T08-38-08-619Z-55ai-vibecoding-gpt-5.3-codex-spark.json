@@ -1,0 +1,196 @@
+{
+  "testedAt": "2026-07-10T08:38:08.618Z",
+  "siteName": "55AI VibeCoding",
+  "endpoint": "https://55ai.xyz/chat/completions",
+  "model": "gpt-5.3-codex-spark",
+  "results": [
+    {
+      "id": "exact",
+      "name": "Exact output",
+      "ok": false,
+      "status": 502,
+      "elapsedMs": 2469,
+      "requestId": "cfeafa6d-c347-41ba-8a13-bac04f15ee44",
+      "expected": "RELAY_TEST_4a66dbcb",
+      "output": "",
+      "responseModel": "",
+      "usage": null,
+      "usageMissing": false,
+      "error": {
+        "message": "Upstream service temporarily unavailable",
+        "type": "upstream_error"
+      }
+    },
+    {
+      "id": "repeat",
+      "name": "temperature=0 repeatability",
+      "ok": false,
+      "samples": [
+        {
+          "ok": false,
+          "status": 502,
+          "elapsedMs": 1196,
+          "output": "",
+          "usage": null,
+          "error": {
+            "message": "Upstream service temporarily unavailable",
+            "type": "upstream_error"
+          }
+        },
+        {
+          "ok": false,
+          "status": 502,
+          "elapsedMs": 1438,
+          "output": "",
+          "usage": null,
+          "error": {
+            "message": "Upstream service temporarily unavailable",
+            "type": "upstream_error"
+          }
+        },
+        {
+          "ok": false,
+          "status": 502,
+          "elapsedMs": 1193,
+          "output": "",
+          "usage": null,
+          "error": {
+            "message": "Upstream service temporarily unavailable",
+            "type": "upstream_error"
+          }
+        },
+        {
+          "ok": false,
+          "status": 502,
+          "elapsedMs": 2314,
+          "output": "",
+          "usage": null,
+          "error": {
+            "message": "Upstream service temporarily unavailable",
+            "type": "upstream_error"
+          }
+        },
+        {
+          "ok": false,
+          "status": 502,
+          "elapsedMs": 1507,
+          "output": "",
+          "usage": null,
+          "error": {
+            "message": "Upstream service temporarily unavailable",
+            "type": "upstream_error"
+          }
+        },
+        {
+          "ok": false,
+          "status": 502,
+          "elapsedMs": 1304,
+          "output": "",
+          "usage": null,
+          "error": {
+            "message": "Upstream service temporarily unavailable",
+            "type": "upstream_error"
+          }
+        },
+        {
+          "ok": false,
+          "status": 502,
+          "elapsedMs": 1438,
+          "output": "",
+          "usage": null,
+          "error": {
+            "message": "Upstream service temporarily unavailable",
+            "type": "upstream_error"
+          }
+        },
+        {
+          "ok": false,
+          "status": 502,
+          "elapsedMs": 1254,
+          "output": "",
+          "usage": null,
+          "error": {
+            "message": "Upstream service temporarily unavailable",
+            "type": "upstream_error"
+          }
+        }
+      ],
+      "elapsedMs": 1456,
+      "minSimilarity": 1,
+      "outputs": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "max_tokens",
+      "name": "max_tokens pass-through",
+      "ok": false,
+      "status": 502,
+      "elapsedMs": 723,
+      "output": "",
+      "completionTokens": null,
+      "usage": null,
+      "error": {
+        "message": "Upstream service temporarily unavailable",
+        "type": "upstream_error"
+      }
+    },
+    {
+      "id": "max_completion_tokens",
+      "name": "max_completion_tokens pass-through",
+      "ok": false,
+      "status": 502,
+      "elapsedMs": 938,
+      "output": "",
+      "completionTokens": null,
+      "usage": null,
+      "error": {
+        "message": "Upstream service temporarily unavailable",
+        "type": "upstream_error"
+      }
+    },
+    {
+      "id": "stream",
+      "name": "Streaming first token",
+      "ok": false,
+      "status": 502,
+      "elapsedMs": 702,
+      "firstByteMs": 702,
+      "firstTokenMs": null,
+      "chunks": 0,
+      "output": "",
+      "error": "{\"error\":{\"message\":\"Upstream service temporarily unavailable\",\"type\":\"upstream_error\"}}"
+    }
+  ],
+  "assessment": {
+    "verdict": "high_risk",
+    "flags": [
+      {
+        "level": "high",
+        "text": "One or more probes failed or returned non-2xx responses."
+      }
+    ],
+    "avgLatencyMs": 1373,
+    "successRate": "0/5",
+    "dilutionProbability": 70,
+    "confidence": "low",
+    "scoreReasons": [
+      {
+        "points": 25,
+        "reason": "failed_or_non_2xx_probe"
+      }
+    ],
+    "finalConclusion": "Estimated dilution/opacity risk is 70%. The relay is suspicious and should be retested before serious use.",
+    "probabilityNote": "Heuristic risk estimate from technical probes, not proof of the exact upstream model."
+  },
+  "id": "2026-07-10T08-38-08-619Z-55ai-vibecoding-gpt-5.3-codex-spark",
+  "fileName": "2026-07-10T08-38-08-619Z-55ai-vibecoding-gpt-5.3-codex-spark.json",
+  "savedAt": "2026-07-10T08:38:08.619Z"
+}
